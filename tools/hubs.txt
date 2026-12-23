@@ -1,5 +1,6 @@
 # 公告彙整頁，一行一個：名稱<TAB>網址。找到新的彙整頁可以加在這裡。
 高餐大研發處轉發公文	https://rd.nkuht.edu.tw/p/403-1009-329-1.php?Lang=zh-tw
+元智研發處轉發公文	https://www.yzu.edu.tw/admin/rd/index.php/tw/2016-01-03-17-25-18
 暨大財金系	https://finance.ncnu.edu.tw/p/403-1091-1252-1.php?Lang=zh-tw
 靜宜研發處	https://research.pu.edu.tw/p/403-1057-644-1.php?Lang=zh-tw
 FeAT 財務工程學會	https://www.feat.org.tw/news.php
