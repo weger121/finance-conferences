@@ -954,14 +954,15 @@ window.claude?.hot?.snapshot(() => S);
 if (window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
 };
 /* 累積瀏覽人次：由 GoatCounter 計算，網站代號寫在 <meta name="goatcounter">。claude.ai 和本機測試不計。
-   同一個瀏覽器 1 小時算一次：上次計入的時間只存在瀏覽器裡，並請 GoatCounter 不要再套用它的 8 小時規則（ns，官方的 no_session）。
+   同一個瀏覽器 15 分鐘算一次（AGAIN）：上次計入的時間只存在瀏覽器裡，並請 GoatCounter 不要再套用它的 8 小時規則（ns，官方的 no_session）。
    瀏覽器不能存東西時，就用它原本的 8 小時規則，免得重新整理也一直加。
-   公開數字 GoatCounter 會存 4 小時。這裡每小時換一個起算日去問，都不晚於上線日，總數一樣，但會拿到新數字 */
+   數字 10 分鐘更新一次（FRESH），頁面開著也會換。GoatCounter 會把公開數字存 4 小時，所以每 10 分鐘換一個起算日去問：
+   都不晚於上線日，總數一樣，但會拿到新數字。一天 144 格，同一個起算日隔天才會再用到 */
 const GC = document.querySelector('meta[name=goatcounter]')?.content;
 if (GC && location.protocol === 'https:' && !window.claude) {
-  const url = 'https://' + GC + '.goatcounter.com/count', H = 36e5, K = 'fincon-hit';
+  const url = 'https://' + GC + '.goatcounter.com/count', AGAIN = 15 * 6e4, FRESH = 10 * 6e4, K = 'fincon-hit';
   const put = (t, off) => { $('hitn').textContent = t; $('hits').classList.toggle('off', off); $('hits').hidden = false; };
-  const due = () => { try { const ago = Date.now() - (+localStorage.getItem(K) || 0); return ago < 0 || ago >= H; } catch { return true; } };
+  const due = () => { try { const ago = Date.now() - (+localStorage.getItem(K) || 0); return ago < 0 || ago >= AGAIN; } catch { return true; } };
   if (due()) {
     const s = el('script'); window.goatcounter = { no_onload: true };
     s.async = true; s.crossOrigin = 'anonymous'; s.dataset.goatcounter = url; s.src = 'https://gc.zgo.at/count.v5.js';
@@ -979,8 +980,16 @@ if (GC && location.protocol === 'https:' && !window.claude) {
     };
     document.head.append(s);
   }
-  const from = new Date(Date.UTC(2026, 11, 23 - Math.floor(Date.now() / H) % 24)).toISOString().slice(0, 10);
-  fetch(url + 'er/TOTAL.json?start=' + from).then(r => r.json()).then(d => put((+d.count.replace(/\D/g, '')).toLocaleString('en-US'), false)).catch(() => put('讀不到，可能被廣告阻擋程式擋住了', true));
+  let asked = -1, has = false;
+  const read = () => {
+    const slot = Math.floor(Date.now() / FRESH);
+    if (slot === asked || (has && document.visibilityState !== 'visible')) return;
+    asked = slot;
+    const from = new Date(Date.UTC(2026, 11, 23 - slot % 144)).toISOString().slice(0, 10);
+    fetch(url + 'er/TOTAL.json?start=' + from).then(r => r.json()).then(d => { put((+d.count.replace(/\D/g, '')).toLocaleString('en-US'), false); has = true; })
+      .catch(() => { if (!has) put('讀不到，可能被廣告阻擋程式擋住了', true); });
+  };
+  read(); setInterval(read, 6e4); document.addEventListener('visibilitychange', read);
 }
 fetch('data.json').then(r => { if (!r.ok) throw Error('data.json ' + r.status); return r.json(); }).then(boot).catch(e => {
   console.error(e); $('list').replaceChildren(el('p', 'none', '清單沒有載入成功，請重新整理頁面。'));
