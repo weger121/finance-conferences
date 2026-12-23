@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>財金研討會投稿清單</title>
+<meta name="claude:search" content="給財金系研究所學生用的研討會投稿清單，也是截稿日追蹤表和投稿行事曆。先選論文領域（公司理財、公司治理、投資、衍生性商品、金融科技、ESG、保險、會計、經濟等 19 種），再依會期、費用、語言、審查篩選；每一場列出截稿日、會期、費用、發表方式和投稿資格，可以收藏、複製或匯出到行事曆。資料每三天重查，頁尾有更新紀錄和免責聲明。藍色會場插圖開場，每一場是一張票券，紅色標截稿、藍色標會期。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="給財金系研究所學生用的研討會投稿清單：截稿日、會期、費用、投稿資格，每三天重查一次。可以依論文領域篩選、收藏、加到行事曆。">
+<meta name="author" content="Weger">
+<meta name="theme-color" content="#2432cf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232432cf'/%3E%3Cpath d='M4 9h8v14H4z' fill='%23ff8a73'/%3E%3Cpath d='M12 9h16v14H12z' fill='%23fff'/%3E%3Cpath d='M16 14h8M16 18h5' stroke='%232432cf' stroke-width='2'/%3E%3Ccircle cx='12' cy='9' r='2' fill='%232432cf'/%3E%3Ccircle cx='12' cy='23' r='2' fill='%232432cf'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://weger121.github.io/finance-conferences/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="財金研討會投稿清單">
+<meta property="og:description" content="給財金系研究所學生用的研討會投稿清單：截稿日、會期、費用、投稿資格，每三天重查一次。可以依論文領域篩選、收藏、加到行事曆。">
+<meta property="og:url" content="https://weger121.github.io/finance-conferences/">
+<meta property="og:image" content="https://weger121.github.io/finance-conferences/og.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap">
+<!-- 這裡只載入固定標題用到的字；場次短名的字由程式依 data.json 補上 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&amp;display=swap&amp;text=0123456789%E4%B8%80%E4%B8%8D%E4%B9%8B%E4%BA%8B%E4%BA%9E%E4%BB%80%E4%BB%96%E4%BB%A5%E4%BB%B6%E4%BD%86%E4%BD%A0%E4%BE%86%E5%85%88%E5%85%8D%E5%85%AC%E5%85%B6%E5%88%B0%E5%89%8D%E5%8F%AF%E5%91%8A%E5%93%AA%E5%95%8F%E5%96%AE%E5%9B%9B%E5%9C%8B%E5%A0%B4%E5%A4%96%E5%AE%9A%E5%AF%AB%E5%BD%B1%E6%80%8E%E6%8A%95%E6%94%B6%E6%96%87%E6%96%99%E6%96%B0%E6%98%8E%E6%99%82%E6%9B%B4%E6%9C%83%E6%9C%9F%E6%9F%A5%E6%AC%A1%E6%B2%92%E6%B4%B2%E6%B8%85%E7%9A%84%E7%9C%8B%E7%A0%94%E7%A8%8B%E7%A8%BF%E7%B3%BB%E7%B4%80%E8%81%B2%E8%97%8F%E8%A6%8F%E8%A8%8E%E8%AB%96%E8%B2%A1%E8%B2%AC%E8%B3%87%E8%BE%A6%E8%BF%91%E9%81%8E%E9%81%B8%E9%82%84%E9%87%91%E9%8C%84%E9%9F%BF%E9%BA%BC%EF%BC%8C%EF%BC%9F">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ground:#fde8e1;--card:#fff;--ink:#14152c;--ink2:#474964;--ink3:#666884;--line:#e3e4ef;--ctl:#8486a3;--blue:#2432cf;--bluet:#212fc2;--tint:#e9ebff;--stub:#ffcfc3;--stub2:#fff1ec;--tile:#fff1ec;--red:#d32817;--redt:#a81a0c;--hall:#2432cf;--hall2:#1b279f;--hall3:#3848e8;--slide:#fff;--disp:"Chiron GoRound TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--num:"Barlow Condensed","Arial Narrow","PingFang TC","Microsoft JhengHei",sans-serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif;--x0:#f1f2f8;--x1:#dfe2ff;--x2:#ffdcd2;--x3:#ffcfc3;--x4:#dcdfff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10112a;--ground:#181a3a;--card:#22254e;--ink:#f2f2fa;--ink2:#c3c5dc;--ink3:#a3a6c6;--line:#383c6d;--ctl:#7b7fae;--blue:#4a5af5;--bluet:#b3bcff;--tint:#30356e;--stub:#5a2a38;--stub2:#3b2a45;--tile:#22254e;--red:#d53826;--redt:#ffab9e;--hall:#1a2190;--hall2:#10155f;--hall3:#2831ad;--slide:#e9ebfb;--x0:#2c3060;--x1:#3b4285;--x2:#30356e;--x3:#2b2f62;--x4:#3d4388}}
+:root[data-theme=dark]{--bg:#10112a;--ground:#181a3a;--card:#22254e;--ink:#f2f2fa;--ink2:#c3c5dc;--ink3:#a3a6c6;--line:#383c6d;--ctl:#7b7fae;--blue:#4a5af5;--bluet:#b3bcff;--tint:#30356e;--stub:#5a2a38;--stub2:#3b2a45;--tile:#22254e;--red:#d53826;--redt:#ffab9e;--hall:#1a2190;--hall2:#10155f;--hall3:#2831ad;--slide:#e9ebfb;--x0:#2c3060;--x1:#3b4285;--x2:#30356e;--x3:#2b2f62;--x4:#3d4388}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--disp);font-weight:800}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.2}
+a{color:var(--bluet);text-underline-offset:3px}
+p,li,h3{text-wrap:pretty}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+svg{display:block}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1272px;margin:0 auto;padding-inline:16px}
+
+/* 會場 */
+.hall{position:relative;overflow:hidden;background:var(--hall);padding:16px 0 74px}
+.hall::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--hall3),var(--hall) 70%);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.hall::after{content:"";position:absolute;inset:auto 0 0;height:64px;background:var(--hall2)}
+.stage{position:relative;z-index:1;display:flex;align-items:flex-end;gap:20px}
+.slide{flex:1;background:var(--slide);color:#14152c;border-radius:4px;outline:7px solid #12184f;padding:20px 16px 26px;margin:7px 7px 0;display:grid;gap:16px 40px}
+.slide h1{font-size:clamp(31px,8.6vw,48px);line-height:1.08}
+.slide p{color:#474964;margin-top:8px;max-width:38em}
+.slide :focus-visible{outline-color:#2432cf}
+.cap{font-size:15px;line-height:1.4;min-height:1.4em}
+.slide .cap{margin:0;color:#14152c;font-weight:600}
+.cap .txt{color:#212fc2;padding:4px 2px;min-height:32px}
+#upd.old{color:#a81a0c;font-weight:600}
+.slide .by{display:flex;flex-wrap:wrap;gap:0 18px;color:#14152c;font-size:15px;font-weight:600}
+.cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin-top:8px;border-bottom:2px solid #14152c}
+.cols div{display:flex;flex-direction:column-reverse;gap:4px;padding-bottom:4px;min-height:118px}
+.cols button{border:0;border-radius:6px;background:#ffcfc3;color:#8f1408;font:700 20px/1 var(--num);height:36px;padding:0;transition:transform .12s}
+.cols button.hot{background:#d32817;color:#fff}
+.cols button.more{background:none;box-shadow:inset 0 0 0 1.5px #d32817;color:#a81a0c}
+.cols button.dim{background:none;box-shadow:inset 0 0 0 1.5px #d9dae8;color:#666884}
+.mlab{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;text-align:center;font-size:14px;line-height:1.7;color:#474964}
+.host{display:none}
+.crowd{position:absolute;z-index:2;left:0;bottom:0;width:100%;height:104px;pointer-events:none}
+
+/* 領域 */
+.pick{padding-top:30px;padding-bottom:28px}
+.pick>p{color:var(--ink2);margin-top:6px;max-width:44em}
+#fields{display:grid;gap:14px;margin-top:16px}
+.fg{display:grid;grid-template-rows:auto 1fr}
+.fg h3{font-size:15px;line-height:1.5;color:var(--ink2);margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+.tile{position:relative;display:grid;justify-items:center;align-content:center;gap:5px;min-height:84px;border:0;border-radius:14px;padding:9px 5px 8px;background:var(--tile);font-size:14px;line-height:1.25;font-weight:600;text-align:center;word-break:keep-all;transition:background .12s}
+.tile .i{width:28px;height:28px;color:var(--bluet);stroke-width:1.6}
+.tile b{font:700 17px/1 var(--num);color:var(--ink2)}
+.tile[aria-pressed=true]{background:var(--blue);color:#fff}
+.tile[aria-pressed=true] :is(.i,b){color:#fff}
+.tile.zero:not([aria-pressed=true]){background:none;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink3)}.tile.zero:not([aria-pressed=true]) :is(.i,b){color:var(--ink3)}
+#allf{display:none}#allf .i{stroke-width:3}
+
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.q{position:relative;flex:1 1 100%}
+.q .i{position:absolute;left:13px;top:12px;color:var(--ink3);pointer-events:none}
+.q input{width:100%;padding-left:42px}
+::placeholder{color:var(--ink3);opacity:1}
+.bar input[type=search],select,.btn,.tog{min-height:44px;border:1.5px solid var(--ctl);border-radius:12px;background-color:var(--bg);padding-block:0;padding-right:12px;font-size:16px}
+select{appearance:none;-webkit-appearance:none;flex:1 1 140px;padding-left:14px;padding-right:32px;background-repeat:no-repeat;background-position:right 12px center;background-size:12px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%237678a0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.500 1.500L6 6l4.500-4.500'/%3E%3C/svg%3E")}
+select.on,.btn.on{background-color:var(--tint);border-color:var(--blue);color:var(--bluet);font-weight:600}
+.tog:has(:checked){background-color:var(--tint);border-color:var(--blue);color:var(--bluet);font-weight:600}
+option{background:var(--bg);color:var(--ink);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding-left:16px;padding-right:16px;white-space:nowrap}
+.tog{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding-left:12px}
+.tog input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--blue)}
+.filters{display:none;flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.filters.open{display:grid}
+.togs{display:flex;gap:8px;grid-column:1/-1}.togs .tog{flex:1 1 auto}
+
+/* 清單 */
+.band{background:var(--ground);padding-bottom:56px}
+.sticky{position:sticky;top:0;z-index:5;background:var(--ground);padding-block:12px 10px}
+.sticky .wrap{display:flex;gap:6px;align-items:center}
+.tabs{display:flex;gap:4px;flex:1}
+.tabs button{min-height:46px;padding:0 9px;border:0;border-radius:12px;background:none;font:800 15.5px/1.2 var(--disp);white-space:nowrap}
+.tabs b{font:700 19px/1 var(--num);margin-left:5px;color:var(--ink2)}
+.tabs button[aria-pressed=true]{background:var(--blue);color:#fff}.tabs [aria-pressed=true] b{color:#fff}
+.sq{width:46px;height:46px;border:0;border-radius:12px;background:var(--card);display:grid;place-items:center;color:var(--bluet);position:relative;flex:none}
+.sq.on::after{content:"";position:absolute;right:7px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+#intro,#hint{padding-top:8px;max-width:46em}
+#news{padding-top:4px;display:flex;flex-wrap:wrap;align-items:center;column-gap:16px}
+#news[hidden]{display:none}
+#hint b{font-weight:700}
+.txt{border:0;background:none;padding:10px 4px;color:var(--bluet);font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.gh{font-size:22px;padding:30px 0 2px}
+.gh:first-child{padding-top:20px}
+.gn{color:var(--ink2);max-width:44em}
+
+.row{margin-top:14px;background:var(--card);border-radius:16px}
+.tk{position:relative;display:grid;grid-template-columns:minmax(0,1fr)}
+.when{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;align-content:center;gap:0 14px;min-height:62px;background:var(--stub);border-radius:16px 16px 0 0;padding:10px 58px 10px 16px;border-bottom:2px dashed var(--ground)}
+.when::before,.when::after,.row.open .panel::before,.row.open .panel::after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:var(--ground)}
+.when::before{left:-9px;bottom:-10px}.when::after{right:-9px;bottom:-10px}
+.d{font:700 46px/1 var(--num);color:var(--redt);white-space:nowrap;grid-row:1/span 3}
+.d.about{font:800 21px/1.3 var(--disp)}
+.w{font-size:14px;line-height:1.45;color:var(--ink)}
+.nb{display:inline-block}
+.left{font-size:15px;font-weight:700;justify-self:start}
+.hot{background:var(--red);color:#fff;border-radius:8px;padding:2px 9px;white-space:nowrap}
+.est .when{background:var(--stub2)}
+.body{padding:14px 16px 4px}
+.body h3{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;font-size:22px;line-height:1.3}
+.fit{font:600 13px/22px var(--sans);padding:0 9px;border-radius:7px;white-space:nowrap}
+.fit.A{background:var(--blue);color:#fff}
+.fit.C{box-shadow:inset 0 0 0 1.5px var(--ctl);color:var(--ink2)}
+.full{font-size:15px;line-height:1.45;color:var(--ink2);margin-top:2px}
+.meta{display:flex;flex-wrap:wrap;gap:3px 14px;margin-top:8px;font-size:15px;line-height:1.5}
+.meta li{display:inline-flex;gap:5px;align-items:center}
+.meta .i{width:18px;height:18px;color:var(--bluet)}
+.meta .u,.meta .u .i{color:var(--ink3)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.tags li{display:inline-flex;align-items:center;gap:5px;min-height:28px;padding:2px 10px 2px 7px;border-radius:9px;background:var(--tint);color:var(--bluet);font-size:14px;font-weight:600;line-height:1.3}
+.tags .i{width:17px;height:17px}
+.tags .g{background:none;box-shadow:inset 0 0 0 1.5px var(--ctl);color:var(--ink2);padding-left:10px}
+.tags .m{background:var(--blue);color:#fff;box-shadow:none}
+.tags .n{background:none;padding-left:2px;color:var(--ink2)}
+.say{margin-top:9px;line-height:1.6}
+.warn{color:var(--redt);margin-top:5px;font-size:15px}
+.up{margin-top:8px;font-size:15px}
+.up b{display:inline-block;background:var(--blue);color:#fff;border-radius:7px;padding:0 8px;margin-right:8px;font-size:13px;line-height:22px}
+.warn .i{width:17px;height:17px;display:inline-block;vertical-align:-3px;margin-right:5px}
+.star{position:absolute;z-index:1;right:6px;top:7px;width:46px;height:46px;border:0;background:none;padding:0;display:grid;place-items:center;border-radius:12px;color:var(--bluet)}
+.star .i{width:26px;height:26px}
+.star[aria-pressed=true] .i{fill:currentColor}
+.time{padding:12px 16px 14px}
+.mon{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;text-align:center;font:600 15px/26px var(--num)}
+.mon i{font-style:normal;border-radius:6px;color:var(--ink3);background:var(--x0)}
+.mon .p{background:var(--x1);color:var(--bluet)}
+.mon .s{background:var(--stub);color:var(--redt)}
+.mon .m{background:var(--red);color:#fff}.mon .e{background:var(--blue);color:#fff}
+.mon .m.e{background:linear-gradient(100deg,var(--red) 50%,var(--blue) 50%)}
+.est .mon .m,.est .mon .e{background:none;box-shadow:inset 0 0 0 2px var(--red);color:var(--redt)}
+.est .mon .e{box-shadow:inset 0 0 0 2px var(--blue);color:var(--bluet)}
+.est .mon .m.e{box-shadow:inset 2px 0 var(--red),inset 0 2px var(--red),inset -2px 0 var(--blue),inset 0 -2px var(--blue)}
+.dates{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:8px;font-size:15px;line-height:1.5}
+.dates li{display:inline-flex;align-items:center;gap:6px}
+.dates li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--stub);flex:none}
+.dates .m::before{background:var(--red)}.dates .e::before{background:var(--blue)}
+.dates .e{font-weight:700}
+.nm{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;margin-top:10px;border:0;border-radius:11px;background:var(--tint);color:var(--bluet);font-weight:700;font-size:15.5px}
+.nm .i{width:16px;height:16px;stroke-width:2.4;transition:transform .15s}
+.nm[aria-expanded=true] .i{transform:rotate(180deg)}
+.past .when{background:var(--line)}.past .d{color:var(--ink2)}.past .mon .m{background:var(--ink3);color:var(--card)}
+
+.panel{position:relative;border-top:2px dashed var(--ground);padding:20px 16px 20px;display:grid;gap:26px}
+.row.open .panel::before{left:-9px;top:-10px}.row.open .panel::after{right:-9px;top:-10px}
+.panel h4{font:800 18px/1.4 var(--disp);margin-bottom:10px}
+.tl li{position:relative;padding:0 0 16px 26px}
+.tl li::before{content:"";position:absolute;left:3px;top:6px;width:13px;height:13px;border-radius:4px;background:var(--stub)}
+.tl li::after{content:"";position:absolute;left:8.5px;top:24px;bottom:-2px;width:2px;background:var(--line)}
+.tl li:last-child::after{display:none}.tl li:last-child{padding-bottom:0}
+.tl .m::before{background:var(--red)}.tl .e::before{background:var(--blue)}.tl .o::before{background:var(--line);box-shadow:inset 0 0 0 2px var(--ctl)}
+.tl b{font-weight:700}
+.tl span,.tl small{display:block}
+.tl small{font-size:14px;color:var(--ink2);line-height:1.5}
+.tl a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px}
+.tl a .i{width:17px;height:17px}
+.facts{display:grid;grid-template-columns:4.6em minmax(0,1fr);font-size:15px}
+.facts>*{padding:7px 0;border-top:1px solid var(--line)}.facts>:nth-child(-n+2){border-top:0;padding-top:0}
+.facts dt{color:var(--ink3)}
+.facts dd,.notes li{overflow-wrap:anywhere}
+.notes li{position:relative;padding-left:18px;font-size:15px}
+.notes li::before{content:"";position:absolute;left:3px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--red)}
+.notes li+li{margin-top:7px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:4px 14px;border-radius:11px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.links a+a{background:var(--tint);color:var(--bluet)}
+.links .i{width:16px;height:16px}
+.panel .btn{margin-top:10px;font-size:15px}
+.chk{margin-top:10px;font-size:14px;color:var(--ink3)}
+textarea{width:100%;min-height:160px;margin-top:8px;font:14px/1.6 var(--sans);color:inherit;background:var(--bg);border:1.5px solid var(--ctl);border-radius:10px;padding:10px}
+.none{background:var(--card);border-radius:16px;margin-top:14px;padding:30px 20px;color:var(--ink2)}
+
+.extra{margin-top:40px}
+.extra h2{font-size:24px}
+.extra>p{margin-top:4px;max-width:46em;color:var(--ink2)}
+.cards{display:grid;gap:10px;margin-top:14px}
+.cards li{background:var(--card);border-radius:14px;padding:12px 16px}
+.cards.t li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 12px;align-items:center}
+.cards b{font:700 26px/1.1 var(--num);color:var(--redt);grid-row:span 2}
+.cards span{display:block;font-weight:600;line-height:1.4}
+.cards small{display:block;font-size:15px;line-height:1.45;color:var(--ink2)}
+
+/* 下半部 */
+.ask{background:var(--hall);color:#fff;padding-block:48px 52px}
+.ask p{margin-top:6px;color:#dde1ff}
+.ask ul{margin-top:22px;display:grid;gap:10px}
+.ask li{background:var(--hall2);border-radius:16px;padding:18px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;font-size:18px;line-height:1.5;font-weight:600}
+.ask li .i,.rules .i{width:44px;height:44px;padding:9px;border-radius:12px;background:#ffcfc3;color:#8f1408}
+.ask .btn{margin-top:18px;border-color:#fff;background:none;color:#fff;font-weight:600}
+.ask :focus-visible,.hall :focus-visible{outline-color:#fff}
+.ask textarea{color:var(--ink)}
+.sec{padding-block:52px 0}
+.sec>p{margin-top:8px;color:var(--ink2);max-width:46em}
+.rules{display:grid;gap:26px 40px;margin-top:24px}
+.rules li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;align-content:start}
+.rules .i{background:var(--stub);color:var(--redt);grid-row:span 2}
+.rules h3{font-size:19px;line-height:1.4;align-self:center}
+.rules p{grid-column:2;color:var(--ink2)}
+.rules a,.sec>p a{display:inline-block}
+.fine{background:var(--stub);margin-top:56px;padding-block:44px}
+.fine .wrap{display:grid;gap:12px}
+.card{background:var(--card);border-radius:16px;padding:24px 18px}
+.card h2{font-size:clamp(23px,3vw,28px);margin-bottom:12px}
+.card h3{font-size:19px;line-height:1.4;margin:22px 0 4px}
+.card p{color:var(--ink2);margin-top:8px}
+.card .notes li{font-size:16px;color:var(--ink2)}
+#log li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+#log li:first-child{border-top:0}
+#log b{font:700 19px/1.35 var(--num)}
+#l-skip li{padding:9px 0;border-bottom:1px solid var(--line)}
+#l-skip{columns:340px 2;column-gap:48px;margin-top:14px}#l-skip li{break-inside:avoid}
+footer{margin-top:64px;background:var(--hall);height:112px;position:relative;overflow:hidden}
+footer svg{position:absolute;left:0;bottom:0;width:100%;height:84px}
+footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
+.hits{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;color:#fff;font-weight:600;font-size:18px}
+.hits b{font:700 44px/1 var(--num)}.hits.off b{font:600 16px/1.6 var(--sans)}
+.hits small{font-size:14px;font-weight:400}.hits.off small{display:none}
+
+@media(hover:hover){
+.cols button:hover{transform:translateY(-2px)}
+.tile:not([aria-pressed=true]):hover{background:var(--x2)}
+.btn:hover{background-color:var(--tint)}.ask .btn:hover{background:var(--hall2)}
+.tabs button:not([aria-pressed=true]):hover,.sq:hover{background:var(--x3)}
+.nm:hover,.star:hover{background:var(--x4)}
+.links a:hover{text-decoration:underline}
+}
+@media(max-width:385px){
+.sticky .wrap{padding-inline:12px}.tabs{gap:2px}
+.tabs button{padding:0 5px;font-size:15px}.tabs b{font-size:17px;margin-left:4px}
+}
+@media(max-width:345px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tabs button{padding:0 2px;font-size:14px}.sq{width:44px}}
+@media(max-width:679px){
+#fields:not(.all) .fg+.fg,#fields:not(.all) .fg h3{display:none}
+#fields:not(.all) .tile:nth-child(n+8):not(#allf):not([aria-pressed=true]){display:none}
+#allf{display:grid;background:none;box-shadow:inset 0 0 0 1.5px var(--ctl)}
+#fields.all #allf{display:none}
+}
+@media(min-width:680px){
+.wrap{padding-inline:20px}
+.hall{padding:22px 0 92px}
+.slide{padding:26px 28px 34px;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:end}
+.slide h1{font-size:clamp(36px,5.4vw,50px)}
+.cols div{min-height:176px}
+.crowd{height:128px}
+.pick{padding-top:36px;padding-bottom:32px}
+#fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.fg:first-child{grid-column:1/-1}
+.fg:first-child .tiles{grid-template-columns:repeat(6,minmax(0,1fr))}
+.q{flex:1 1 200px}
+.bar>select{flex:0 1 190px}
+.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.togs{grid-column:auto}
+.tabs button{padding:0 16px;font-size:17px}
+.tk{grid-template-columns:128px minmax(0,1fr)}
+.when{display:block;align-content:normal;min-height:0;grid-row:span 2;border-radius:16px 0 0 16px;border-bottom:0;border-right:2px dashed var(--ground);padding:18px 14px}
+.when::before{left:auto;right:-10px;top:-9px;bottom:auto}.when::after{right:-10px;bottom:-9px}
+.row.open .when{border-radius:16px 0 0 0}.row.open .when::after{display:none}
+.d.about{font-size:20px;line-height:1.25;margin-bottom:4px}.d.about .nb{display:block}.d.about .nb:first-child{font-size:26px;line-height:1.15}
+.left{display:inline-block;margin-top:8px}
+.body{padding:16px 20px 4px 20px}.body h3{padding-right:44px}.star{right:8px;top:8px}
+.time{padding:12px 20px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;align-items:center}
+.mon,.dates{grid-column:1/-1}
+.time .dates{grid-column:1}.nm{width:auto;padding:0 12px;margin:4px -12px 0 0;background:none}
+.panel{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 36px;padding:24px 22px 26px}
+.panel>:last-child{grid-column:1/-1}
+.cards{grid-template-columns:1fr 1fr}
+.ask ul,.rules,.fine .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{padding:28px 28px 30px}
+}
+@media(min-width:1080px){
+.wrap{padding-inline:24px}
+.hall{padding-top:26px}
+.stage{gap:34px}
+.slide{padding-bottom:64px}.cols button{height:32px}
+.host{display:block;flex:0 0 214px;height:276px;margin-bottom:-28px}
+.crowd{height:150px}
+#fields{grid-template-columns:6fr 2fr 2fr;gap:22px}
+.fg:first-child{grid-column:auto}
+.fg .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{min-height:92px}
+.bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.filters,.filters.open{display:contents}
+#more{display:none}
+.tk{grid-template-columns:150px minmax(0,1fr) 372px}
+.when{grid-row:auto;padding:20px 18px}
+.d{font-size:48px}.d.about{font-size:21px}.d.about .nb:first-child{font-size:29px}
+.body{padding:18px 8px 18px 24px}.body h3{padding-right:0}
+.time{padding:20px 24px 18px 16px;display:flex;flex-direction:column;align-items:stretch;gap:0}
+.mon{margin-right:46px;font-size:16px;line-height:28px}
+.nm{margin:6px 0 0 -12px;align-self:flex-start}
+.panel{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;padding:26px 24px 28px}
+.panel>:last-child{grid-column:auto}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ask ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ask li{grid-template-columns:minmax(0,1fr);align-content:start;gap:16px;padding:22px 20px}
+.rules{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="v-short" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><circle cx="-19" cy="9" r="4.5" fill="var(--k)"/><circle cx="19" cy="9" r="4.5" fill="var(--k)"/><path d="M-20 8C-23-15-11-21 0-21S23-15 20 8C18 20 9 23 0 23S-18 20-20 8z" fill="var(--h)"/><path d="M-15-9C-11-17-6-18.5 0-18.5" stroke="#fff" stroke-opacity=".45" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol><symbol id="v-bob" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><path d="M-25 25C-31-15-15-23 0-23S31-15 25 25C15 31-15 31-25 25z" fill="var(--h)"/><path d="M-15-9C-11-17-6-18.5 0-18.5" stroke="#fff" stroke-opacity=".45" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol><symbol id="v-tail" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><path d="M-20 6C-23-15-11-21 0-21S23-15 20 6C18 19 9 23 0 23S-18 19-20 6z" fill="var(--h)"/><path d="M-6 2C-13 22-10 42 1 55 11 40 12 20 6 2z" fill="var(--h)"/><path d="M-6 2C-9 11-10 20-9 28" stroke="#fff" stroke-opacity=".25" stroke-width="2" fill="none"/><rect x="-8" y="-2" width="16" height="6" rx="3" fill="#ff8f7c"/><path d="M-15-9C-11-17-6-18.5 0-18.5" stroke="#fff" stroke-opacity=".45" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol><symbol id="v-bun" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><circle cx="0" cy="-26" r="11" fill="var(--h)"/><path d="M-20 6C-23-15-11-21 0-21S23-15 20 6C18 19 9 23 0 23S-18 19-20 6z" fill="var(--h)"/><path d="M-15-9C-11-17-6-18.5 0-18.5" stroke="#fff" stroke-opacity=".45" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol><symbol id="v-long" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><path d="M-22 2C-24-17-12-22 0-22S24-17 22 2l5 48c-14 7-40 7-54 0z" fill="var(--h)"/><path d="M4-10c3 20 4 40 3 62" stroke="#fff" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M-15-9C-11-17-6-18.5 0-18.5" stroke="#fff" stroke-opacity=".45" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol><symbol id="v-curly" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><g fill="var(--h)"><circle cx="0" cy="2" r="21"/><circle cx="-17" cy="-8" r="10"/><circle cx="17" cy="-8" r="10"/><circle cx="0" cy="-17" r="11"/><circle cx="-21" cy="8" r="9"/><circle cx="21" cy="8" r="9"/><circle cx="-13" cy="19" r="9"/><circle cx="13" cy="19" r="9"/></g></symbol><symbol id="v-cap" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><path d="M-20 8C-23-15-11-21 0-21S23-15 20 8C18 20 9 23 0 23S-18 20-20 8z" fill="var(--h)"/><path d="M-22 3C-24-17-12-24 0-24S24-17 22 3C10-2-10-2-22 3z" fill="var(--x)"/><path d="M-9 1C-7-8 7-8 9 1" stroke="var(--h)" stroke-width="3" fill="none"/></symbol><symbol id="v-phones" overflow="visible"><path d="M-9 16h18v18c-4 6-14 6-18 0z" fill="var(--k)"/><path d="M-43 120V66C-43 45-30 37-12 33c4 6 20 6 24 0C30 37 43 45 43 66v54z" fill="var(--c)"/><path d="M14 33c17 4 29 12 29 33v54H20C24 92 24 60 14 33z" fill="#0b1050" fill-opacity=".16"/><path d="M-20 8C-23-15-11-21 0-21S23-15 20 8C18 20 9 23 0 23S-18 20-20 8z" fill="var(--h)"/><path d="M-22 6C-25-20-11-26 0-26S25-20 22 6" stroke="var(--x)" stroke-width="5" fill="none"/><rect x="-28" y="1" width="11" height="19" rx="5" fill="var(--x)"/><rect x="17" y="1" width="11" height="19" rx="5" fill="var(--x)"/></symbol><symbol id="v-seat" overflow="visible"><path d="M-47 190V96a14 14 0 0 1 14-14h66a14 14 0 0 1 14 14v94z" fill="var(--c)"/><path d="M-40 92a9 9 0 0 1 8-5h64a9 9 0 0 1 8 5" stroke="#fff" stroke-opacity=".28" stroke-width="2" fill="none" stroke-linecap="round"/></symbol><symbol id="v-far" overflow="visible"><path d="M-32 60V40C-32 26-22 21-9 18V9C-18 3-17-17 0-17S18 3 9 9v9C22 21 32 26 32 40v20z"/></symbol></defs></svg>
+<header class="hall">
+<div class="wrap stage">
+<div class="slide">
+<div>
+<h1><span class="nb">財金研討會</span><span class="nb">投稿清單</span></h1>
+<p>照截稿日排序，每三天重查一次，<span id="upd"></span>投稿前請以主辦單位的公告為準。</p>
+<p class="by"><span>建立人：Weger</span><span>協作工具：Claude Code</span></p>
+</div>
+<div>
+<p class="cap" id="cap" aria-live="polite"></p>
+<div class="cols" id="cols"></div>
+<div class="mlab" id="mlab" aria-hidden="true"></div>
+</div>
+</div>
+<svg class="host" viewBox="0 0 214 276" aria-hidden="true">
+<path d="M92 118 58 112 30 84" stroke="#d32817" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="25" cy="78" r="10" fill="#f6cba9"/><path d="M22 74 4 58" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M82 190v-58c0-22 14-30 32-33 6 7 24 7 30 0 18 3 32 11 32 33v58z" fill="#d32817"/><path d="M146 99c18 4 30 11 30 33v58h-28c6-30 6-62-2-91z" fill="#8f1408" fill-opacity=".45"/>
+<path d="M114 99l15 34 15-34-8-5h-14z" fill="#fff"/><path d="M129 108l5 7-5 24-5-24z" fill="#2432cf"/><path d="M119 80h20v17c-5 7-15 7-20 0z" fill="#e2a883"/>
+<ellipse cx="129" cy="62" rx="22" ry="26" fill="#f6cba9"/><path d="M107 64c-6-26 4-38 22-38s29 11 22 38c-1-12-6-18-12-21-9 4-20 5-26 3-3 4-5 10-6 18z" fill="#0f1340"/><path d="M112 40c4-7 9-9 15-9" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M121 74c5 4 11 4 16 0" stroke="#8f4a2c" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="121" cy="62" r="2.2" fill="#0f1340"/><circle cx="137" cy="62" r="2.2" fill="#0f1340"/>
+<path d="M66 188h130l-14 152H80z" fill="#ffcfc3"/><path d="M170 188h26l-14 152h-23z" fill="#f2a593"/><rect x="56" y="176" width="150" height="15" rx="5" fill="#fff"/><path d="M186 176h15a5 5 0 0 1 5 5v5a5 5 0 0 1-5 5h-15z" fill="#d9dcf6"/>
+<path d="M98 268l16-18 13 9 22-28" stroke="#d32817" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M138 230h12v12" stroke="#d32817" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 176 82 146" stroke="#0f1340" stroke-width="4" stroke-linecap="round"/><ellipse cx="81" cy="140" rx="6" ry="9" fill="#0f1340" transform="rotate(-12 81 140)"/></svg>
+</div>
+<svg class="crowd" viewBox="0 0 2400 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#141c7a"><use href="#v-far" x="-18" y="24"/><use href="#v-far" x="66" y="26"/><use href="#v-far" x="150" y="23"/><use href="#v-far" x="234" y="25"/><use href="#v-far" x="318" y="22"/><use href="#v-far" x="402" y="24"/><use href="#v-far" x="486" y="26"/><use href="#v-far" x="570" y="23"/><use href="#v-far" x="654" y="25"/><use href="#v-far" x="738" y="22"/><use href="#v-far" x="822" y="24"/><use href="#v-far" x="906" y="26"/><use href="#v-far" x="990" y="23"/><use href="#v-far" x="1074" y="25"/><use href="#v-far" x="1158" y="22"/><use href="#v-far" x="1242" y="24"/><use href="#v-far" x="1326" y="26"/><use href="#v-far" x="1410" y="23"/><use href="#v-far" x="1494" y="25"/><use href="#v-far" x="1578" y="22"/><use href="#v-far" x="1662" y="24"/><use href="#v-far" x="1746" y="26"/><use href="#v-far" x="1830" y="23"/><use href="#v-far" x="1914" y="25"/><use href="#v-far" x="1998" y="22"/><use href="#v-far" x="2082" y="24"/><use href="#v-far" x="2166" y="26"/><use href="#v-far" x="2250" y="23"/><use href="#v-far" x="2334" y="25"/><use href="#v-far" x="2418" y="22"/></g><use href="#v-long" x="34" y="45" style="--c:#ffffff;--h:#0f1340;--k:#f6cba9"/><use href="#v-short" x="140" y="50" style="--c:#a9b4ff;--h:#5a3427;--k:#e2a883"/><use href="#v-cap" x="246" y="48" style="--c:#ff6f59;--h:#0f1340;--k:#f6cba9;--x:#ffffff"/><use href="#v-curly" x="352" y="46" style="--c:#ffffff;--h:#0f1340;--k:#c98d68"/><use href="#v-tail" x="458" y="44" style="--c:#a9b4ff;--h:#3a1f2e;--k:#f6cba9"/><use href="#v-short" x="564" y="49" style="--c:#ffcfc3;--h:#0f1340;--k:#e2a883"/><use href="#v-bob" x="670" y="47" style="--c:#ffffff;--h:#0f1340;--k:#f6cba9"/><use href="#v-bun" x="776" y="45" style="--c:#6674ff;--h:#5a3427;--k:#f6cba9"/><use href="#v-phones" x="882" y="50" style="--c:#a9b4ff;--h:#0f1340;--k:#e2a883;--x:#ffffff"/><use href="#v-long" x="988" y="48" style="--c:#ffcfc3;--h:#0f1340;--k:#f6cba9"/><use href="#v-short" x="1094" y="46" style="--c:#ff6f59;--h:#3a1f2e;--k:#e2a883"/><use href="#v-tail" x="1200" y="44" style="--c:#ffffff;--h:#0f1340;--k:#f6cba9"/><use href="#v-bob" x="1412" y="47" style="--c:#a9b4ff;--h:#5a3427;--k:#f6cba9"/><use href="#v-cap" x="1518" y="45" style="--c:#ffffff;--h:#0f1340;--k:#e2a883;--x:#ff6f59"/><use href="#v-curly" x="1624" y="50" style="--c:#ffcfc3;--h:#3a1f2e;--k:#c98d68"/><use href="#v-short" x="1730" y="48" style="--c:#a9b4ff;--h:#0f1340;--k:#f6cba9"/><use href="#v-long" x="1836" y="46" style="--c:#ff6f59;--h:#5a3427;--k:#e2a883"/><use href="#v-bun" x="1942" y="44" style="--c:#ffffff;--h:#0f1340;--k:#f6cba9"/><use href="#v-short" x="2048" y="49" style="--c:#6674ff;--h:#3a1f2e;--k:#e2a883"/><use href="#v-tail" x="2154" y="47" style="--c:#ffcfc3;--h:#0f1340;--k:#f6cba9"/><use href="#v-bob" x="2260" y="45" style="--c:#ffffff;--h:#3a1f2e;--k:#f6cba9"/><use href="#v-phones" x="2366" y="50" style="--c:#ffcfc3;--h:#0f1340;--k:#f6cba9;--x:#ff6f59"/><use href="#v-seat" x="34" y="0" style="--c:#12184f"/><use href="#v-seat" x="140" y="0" style="--c:#12184f"/><use href="#v-seat" x="246" y="0" style="--c:#12184f"/><use href="#v-seat" x="352" y="0" style="--c:#12184f"/><use href="#v-seat" x="458" y="0" style="--c:#12184f"/><use href="#v-seat" x="564" y="0" style="--c:#12184f"/><use href="#v-seat" x="670" y="0" style="--c:#12184f"/><use href="#v-seat" x="776" y="0" style="--c:#12184f"/><use href="#v-seat" x="882" y="0" style="--c:#12184f"/><use href="#v-seat" x="988" y="0" style="--c:#12184f"/><use href="#v-seat" x="1094" y="0" style="--c:#12184f"/><use href="#v-seat" x="1200" y="0" style="--c:#12184f"/><use href="#v-seat" x="1306" y="-14" style="--c:#e0402d"/><use href="#v-seat" x="1412" y="0" style="--c:#12184f"/><use href="#v-seat" x="1518" y="0" style="--c:#12184f"/><use href="#v-seat" x="1624" y="0" style="--c:#12184f"/><use href="#v-seat" x="1730" y="0" style="--c:#12184f"/><use href="#v-seat" x="1836" y="0" style="--c:#12184f"/><use href="#v-seat" x="1942" y="0" style="--c:#12184f"/><use href="#v-seat" x="2048" y="0" style="--c:#12184f"/><use href="#v-seat" x="2154" y="0" style="--c:#12184f"/><use href="#v-seat" x="2260" y="0" style="--c:#12184f"/><use href="#v-seat" x="2366" y="0" style="--c:#12184f"/></svg>
+</header>
+
+<main>
+<section class="wrap pick" id="pick">
+<h2>你的論文寫什麼？</h2>
+<p>可以選好幾個。領域照各場徵稿公告寫的主題標，數字是寫明收這個領域的場次。</p>
+<div id="fields"></div>
+<div class="bar" role="search">
+<div class="q"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l4.5 4.5"/></svg><input type="search" id="f-q" aria-label="搜尋研討會" placeholder="找校名、主題、城市"></div>
+<select id="f-end" aria-label="最晚要在幾月前發表完">
+<option value="">會期不限</option>
+</select>
+<button type="button" class="btn" id="more" aria-expanded="false" aria-controls="filters"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.500v5M9 14.500v5"/></svg><span></span></button>
+<div class="filters" id="filters">
+<select id="f-fee" aria-label="費用"><option value="">費用不限</option><option value="free">免費</option><option value="k">NT$1,000 以下</option></select>
+<select id="f-mode" aria-label="發表方式"><option value="">形式不限</option><option value="oral">可口頭發表</option><option value="poster">可海報發表</option><option value="online">可線上發表</option></select>
+<select id="f-rev" aria-label="審查"><option value="">審查不限</option><option value="yes">有審查</option><option value="blind">寫明匿名審查</option></select>
+<select id="f-area" aria-label="地區"><option value="">地區不限</option><option value="north">北部</option><option value="central">中部</option><option value="south">南部</option><option value="east">東部和離島</option></select>
+<select id="f-fit" aria-label="財經比重"><option value="">財經比重不限</option><option value="AB">主場或有財金子題</option><option value="A">只看財經主場</option></select>
+<div class="togs"><label class="tog"><input type="checkbox" id="f-zh">可用中文</label>
+<label class="tog"><input type="checkbox" id="f-nomb">不用入會</label></div>
+</div>
+</div>
+</section>
+
+<div class="band">
+<div class="sticky"><div class="wrap">
+<nav class="tabs" id="tabs" aria-label="清單分類">
+<button type="button" id="t-open" data-tab="open">可以投<b></b></button>
+<button type="button" id="t-est" data-tab="est">還沒公告<b></b></button>
+<button type="button" id="t-abroad" data-tab="abroad">國外<b></b></button>
+<button type="button" id="t-star" data-tab="star">收藏<b></b></button>
+</nav>
+<button type="button" class="sq" id="tofilter" aria-label="回到領域和篩選條件"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.500v5M9 14.500v5"/></svg></button>
+</div></div>
+<div class="wrap">
+<p id="intro"></p>
+<p id="news" hidden></p>
+<div id="hint" role="status"></div>
+<div class="acts" id="staracts" hidden>
+<button type="button" class="btn" id="copyall"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5.5 15H4V4h11v1.5"/></svg><span>複製清單</span></button>
+<button type="button" class="btn" id="ics" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.500L12 15l4.5-4.500M4 20h16"/></svg><span>下載行事曆檔（.ics）</span></button>
+</div>
+<div id="list"></div>
+
+<section class="extra" id="x-abroad" hidden>
+<h2>其他亞洲場次</h2>
+<p>日期來自 <a href="https://www.faeconf.com/finance-conference-deadlines-2027">FAEConf 財金彙整頁</a>、<a href="https://www.faeconf.com/accounting-conference-deadlines-2027">會計彙整頁</a>和搜尋結果，沒有逐場回官網核對。</p>
+<ul class="cards t" id="tracker"></ul>
+</section>
+<section class="extra" id="x-est" hidden>
+<h2>辦過，但近期時程查不到</h2>
+<ul class="cards" id="lost"></ul>
+</section>
+</div>
+</div>
+
+<section class="ask"><div class="wrap">
+<h2>投之前，先問系辦四件事</h2>
+<p>哪些場次算數，要看系上的畢業規定。</p>
+<ul id="asks">
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4.500M8 20.500h8M7.5 12l3-3 2 2 4-4"/></svg><span>海報發表和線上發表算不算？</span></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 2.800V11c0 4.8-3 8-7.5 10-4.5-2-7.5-5.2-7.5-10V5.800zM8.5 11.800l2.5 2.5 4.5-5"/></svg><span>只審摘要的研討會，算不算有審查？</span></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v11.500H4zM8 8h8M8 11.500h4.500M15.5 13v7.500l2-1.3 2 1.300V13"/></svg><span>要交接受函、發表證明，還是論文集？</span></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 5c4-2 7 2 14 0v9c-7 2-10-2-14 0"/></svg><span>有沒有限定主辦單位？自己學校辦的算不算？</span></li>
+</ul>
+<button type="button" class="btn" id="askcopy"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5.5 15H4V4h11v1.5"/></svg><span>複製這四題</span></button>
+</div></section>
+
+<section class="sec wrap">
+<h2>會影響你選哪一場的規定</h2>
+<ul class="rules" id="rules"></ul>
+</section>
+
+<section class="fine"><div class="wrap">
+<div class="card" id="disclaimer">
+<h2>免責聲明</h2>
+<ul class="notes">
+<li>這是個人整理的參考資料，不是學校、學會或任何主辦單位的官方網站。</li>
+<li>資料由 AI 協助蒐集和更新，可能寫錯、漏掉或來不及更新。截稿日、會期、費用和投稿資格，一律以主辦單位的最新公告為準。</li>
+<li>寫「約」的日期是照上一屆推估，不是公告。</li>
+<li>收進清單不代表推薦，也不保證系上承認。能不能抵畢業門檻，請先問系辦。</li>
+<li>因為使用這份清單而錯過截稿、多付費用或有其他損失，整理者不負賠償責任。</li>
+<li>外部連結的內容由各網站負責。頁面不收集個人資料，收藏只存在你自己的瀏覽器裡。</li>
+</ul>
+</div>
+<div class="card">
+<h2>資料怎麼來</h2>
+<p>每三天先比對每一場的官方連結有沒有變動，再找新公告。當天連不上的官網，那一場的查核日會停在上一次讀到的日期。</p>
+<p>「可以投」和「國外」的日期、費用、資格，來自主辦單位的公告、附件或官網。「還沒公告」是上一屆的資料，新一屆的日期和費用都可能改變。</p>
+<p>領域照徵稿公告、附件和海報寫的主題標，沒寫到的就不標。公告只寫「財務金融」或「財務管理」的，另外列成「不分細項」。</p>
+<p>只在系上轉寄、沒有對外公告的場次可能會漏掉。要登入 Google 才能看的表單，內容沒有確認過。</p>
+<h3>更新紀錄</h3>
+<ul id="log"></ul>
+</div>
+</div></section>
+
+<section class="sec wrap">
+<h2>看過但沒收</h2>
+<ul id="l-skip"></ul>
+</section>
+</main>
+<footer><div class="wrap hits" id="hits" hidden><span>累積瀏覽人次</span><b id="hitn"></b><small>由 GoatCounter 統計，只算次數，不記錄是誰。</small></div><svg viewBox="0 0 2400 84" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#v-seat" x="34" y="-48" style="--c:#12184f"/><use href="#v-seat" x="140" y="-48" style="--c:#12184f"/><use href="#v-seat" x="246" y="-48" style="--c:#12184f"/><use href="#v-seat" x="352" y="-48" style="--c:#12184f"/><use href="#v-seat" x="458" y="-48" style="--c:#12184f"/><use href="#v-seat" x="564" y="-48" style="--c:#12184f"/><use href="#v-seat" x="670" y="-48" style="--c:#12184f"/><use href="#v-seat" x="776" y="-48" style="--c:#12184f"/><use href="#v-seat" x="882" y="-48" style="--c:#12184f"/><use href="#v-seat" x="988" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1094" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1200" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1306" y="-48" style="--c:#e0402d"/><use href="#v-seat" x="1412" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1518" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1624" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1730" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1836" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1942" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2048" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2154" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2260" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2366" y="-48" style="--c:#12184f"/></svg></footer>
+
+<script type="application/json" id="icons">{
+"absent":"M10 4.500a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.600zM3.5 20.500c0-4 2.5-6.5 6.5-6.5 1.5 0 2.8.3 3.8 1M16 16l4.5 4.500M20.5 16L16 20.5",
+"acct":"M6 3h12v18H6zM9 6.500h6v3H9zM9 13.500h.01M12 13.500h.01M15 13.500h.01M9 17h.01M12 17h.01M15 17h.01",
+"ai":"M7 7h10v10H7zM10 10h4v4h-4zM9.5 3.500V7M14.5 3.500V7M9.5 17v3.500M14.5 17v3.500M3.5 9.500H7M3.5 14.500H7M17 9.500h3.500M17 14.500h3.5",
+"all":"M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
+"bank":"M3 9.500L12 4l9 5.500zM5.5 10v7M10 10v7M14 10v7M18.5 10v7M3.5 17h17M3 20.500h18",
+"behav":"M9 21v-3.500H7.500A1.5 1.5 0 0 1 6 16v-2.500L4 13l2-4C6 5.5 9 3 12.5 3 16.5 3 20 6 20 10c0 3-1.5 4.5-2.5 6.500V21M9.5 10.500h1.500l1.5-2.5 2 4.5 1-2H17",
+"cal":"M4 6h16v14.500H4zM4 10.500h16M8 3.500V7M16 3.500V7M12 13v5M9.5 15.500h5",
+"cert":"M4 4h16v11.500H4zM8 8h8M8 11.500h4.500M15.5 13v7.500l2-1.3 2 1.300V13",
+"clock":"M12 3.500a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 7.500V12l3.2 2.2",
+"coin":"M12 3.500a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM14.5 9c-.5-1-1.5-1.3-2.5-1.3-1.5 0-2.5.8-2.5 2s1 1.8 2.5 2.2 2.7 1 2.7 2.2-1.2 2.2-2.7 2.200c-1.2 0-2.3-.5-2.8-1.600M12 6.200v11.6",
+"copy":"M9 9h11v11H9zM5.5 15H4V4h11v1.5",
+"corp":"M3 21h18M5 21V4h9v17M14 9h5v12M8 8h3M8 12h3M8 16h3",
+"deriv":"M4 3v17h17M4 14.500h7.500L19 6M11.5 17.500v-.01M11.5 11v-.01M11.5 7.500v-.01",
+"down":"M5 9l7 7 7-7",
+"econ":"M4 3v17h17M7.5 6.500c2 5 5.5 8 11 9.500M7.5 16.500c5-1.5 8.5-5 10.5-11",
+"esg":"M20 4C10 4 5 8.5 5 14.5 5 17.5 7 19.5 10 19.5 16.5 19.5 20 14 20 4zM3.5 21C5.5 16.5 9 13 14 10.5",
+"fintech":"M15 8V4.500A1.5 1.5 0 0 0 13.5 3h-7A1.5 1.5 0 0 0 5 4.500v15A1.5 1.5 0 0 0 6.5 21h7a1.5 1.5 0 0 0 1.5-1.500V18M9 18h2M12 13h.01M14.5 10.500a3.5 3.5 0 0 1 0 5M17.5 8a7 7 0 0 1 0 10",
+"flag":"M5 21V4M5 5c4-2 7 2 14 0v9c-7 2-10-2-14 0",
+"gift":"M4 9h16v4H4zM5.5 13v7.500h13V13M12 9v11.500M12 9C9 9 7.5 7.5 7.5 6A2 2 0 0 1 9.5 4C11 4 12 6 12 9zM12 9c3 0 4.5-1.5 4.5-3a2 2 0 0 0-2-2C13 4 12 6 12 9z",
+"gov":"M9 3h6v5H9zM3 16h5v5H3zM9.5 16h5v5h-5zM16 16h5v5h-5zM12 8v8M5.5 16v-4h13v4",
+"ins":"M12 3v1.500M3 13a9 8.5 0 0 1 18 0c-1.5-1.5-4.5-1.5-6 0-1.5-1.5-4.5-1.5-6 0-1.5-1.5-4.5-1.5-6 0zM12 12v6.500a2 2 0 0 0 4 0",
+"intl":"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 2.5 4 5.5 4 9s-1 6.5-4 9M12 3c-3 2.5-4 5.5-4 9s1 6.5 4 9",
+"inv":"M3 20h18M4 15.500l5-5 4 3.5 7-8.500M15.5 5.500H20V10",
+"lang":"M3.5 6.500h9M8 4v2.500M10.5 6.500C10 10.5 7 13.5 3.8 15M5.5 9.500c1 2.5 3 4.5 5.5 5.500M12.5 20.500L16.5 10l4 10.500M13.8 17h5.4",
+"law":"M12 4v16.500M7.5 20.500h9M5 7h14M5 7l-2.5 6.500c1 1.5 4 1.5 5 0zM19 7l-2.5 6.500c1 1.5 4 1.5 5 0z",
+"link":"M14 4h6v6M20 4l-9 9M17 14v6H4V7h6",
+"mgmt":"M3.5 8h17v11.500h-17zM9 8V5h6v3M3.5 13h17M12 12v2.5",
+"mic":"M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.500V21M8.5 21h7",
+"more":"M6 12h.01M12 12h.01M18 12h.01",
+"people":"M8.5 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM3 20c0-4 2-6.5 5.5-6.500S14 16 14 20M16 5.500a2.7 2.7 0 0 1 0 5.300M16.5 13.500c3 .3 4.5 2.5 4.5 6",
+"pin":"M12 21c4-4.5 6.5-8 6.5-11a6.5 6.5 0 0 0-13 0c0 3 2.5 6.5 6.5 11zM12 8a2.2 2.2 0 1 0 0 4.400A2.2 2.2 0 0 0 12 8z",
+"plane":"M3 13l18-8-5.5 15-4-5.500zM11.5 14.500L21 5",
+"quant":"M3 20h18M3.5 17.500c4.5 0 4.5-12 8.5-12s4 12 8.5 12M12 9v11",
+"re":"M3.5 11.500L12 4l8.5 7.500M6 9.500V20h12V9.500M10 20v-6h4v6",
+"screen":"M3 4h18v12H3zM12 16v4.500M8 20.500h8M7.5 12l3-3 2 2 4-4",
+"shield":"M12 3l7.5 2.800V11c0 4.8-3 8-7.5 10-4.5-2-7.5-5.2-7.5-10V5.800zM8.5 11.800l2.5 2.5 4.5-5",
+"star":"M12 3.200l2.7 5.6 6.1.8-4.5 4.2 1.1 6.100L12 17l-5.4 2.9 1.1-6.100L3.2 9.600l6.1-.8z",
+"tax":"M6 3v18l2-1.5 2 1.5 2-1.5 2 1.5 2-1.5 2 1.500V3zM9.5 8.500h.01M14.5 14h.01M14.5 8l-5 6.5",
+"trade":"M3 15.500h18L18.5 20H6zM6 15.500V11h5v4.500M11 15.500V7h5.500v8.500M16.5 11H19v4.5",
+"twice":"M4 7h9v13H4zM8 7V4h12v13h-7",
+"warn":"M12 4L2.8 20h18.400zM12 10v4.500M12 17.300v.01"
+}</script>
+<script>
+{
+const $ = id => document.getElementById(id), ICONS = JSON.parse($('icons').textContent);
+const DAY = 864e5, WD = '日一二三四五六';
+const el = (tag, cls, ...kids) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  for (const k of kids) if (k != null && k !== '') n.append(k);
+  return n;
+};
+const a = (href, text) => { const n = el('a', '', text); n.href = href; return n; };
+const icon = k => {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS(s.namespaceURI, 'path');
+  s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('class', 'i'); s.setAttribute('aria-hidden', 'true'); p.setAttribute('d', ICONS[k]); s.append(p); return s;
+};
+
+/* 資料都在 data.json，這裡只負責畫面 */
+const boot = D => {
+const R = D.recs;
+
+/* 日期：一律拆字串算，不經過時區 */
+const P = s => s.split('-').map(Number);
+const num = s => { const [y, m, d] = P(s); return Date.UTC(y, m - 1, d) / DAY; };
+const iso = n => new Date(n * DAY).toISOString().slice(0, 10);
+const now = new Date(), TODAY = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / DAY;
+const md = s => P(s)[1] + '/' + P(s)[2];
+const wd = s => WD[new Date(num(s) * DAY).getUTCDay()];
+const mdw = s => md(s) + '（' + wd(s) + '）';
+const ymdw = s => P(s)[0] + '/' + mdw(s);
+const xun = s => { const [, m, d] = P(s); return m + ' 月' + (d <= 10 ? '上旬' : d <= 20 ? '中旬' : '下旬'); };
+const span = (x, y) => !y || y === x ? mdw(x) : P(x)[1] === P(y)[1] ? md(x) + '–' + P(y)[2] : md(x) + '–' + md(y);
+const clock = t => ({'08:00': '早上 8 點', '12:00': '中午 12 點', '17:00': '下午 5 點'})[t] || (/^\d/.test(t || '') ? '' : t || '');
+const ym = s => P(s)[0] * 12 + P(s)[1] - 1;
+const slash = s => s.replaceAll('-', '/');
+/* 當天官網連不上的場次，查核日停在上一次讀到的日期 */
+const seen = r => D.late?.[r.id] || D.chk;
+
+const isEst = r => r.t === 'est';
+const addY = (s, k) => P(s)[0] + k + s.slice(4);
+const FD = Object.fromEntries(D.fields.map(([k, name, g, note]) => [k, {k, name, g, note}]));
+for (const r of R) {
+  // 還沒公告的：上一屆日期整組往後推幾年，推到會期還沒過
+  r.k = 0; if (isEst(r)) do r.k++; while (num(addY(r.lev[1] || r.lev[0], r.k)) < TODAY);
+  const L = (isEst(r) ? r.ldl : r.dl) || [];
+  r.main = L.find(x => x[3]) || L[0];
+  r.d = r.main ? addY(r.main[1], r.k) : '';
+  const e = (r.lev || r.ev).map(s => addY(s, r.k));
+  r.e0 = e[0]; r.e1 = e[1] || e[0];
+  r.look = r.ann ? addY(r.ann, r.k) : '';
+  r.up = D.log.find(x => x[1] === r.id && TODAY - num(x[0]) <= 14);
+  r.txt = [r.n, r.s, r.o, r.city, r.v, r.topic, r.key, ...r.tp.map(k => FD[k].name)].join(' ').toLowerCase();
+}
+const byId = Object.fromEntries(R.map(r => [r.id, r]));
+
+/* 狀態 */
+const F0 = {q: '', end: '', fit: '', fee: '', mode: '', rev: '', area: '', zh: false, nomb: false, fd: ''};
+const KEYS = Object.keys(F0).filter(k => k !== 'fd'), HASH = {open: 'open', est: 'expected', abroad: 'abroad', star: 'saved'};
+let S = {tab: 'open', f: {...F0}, inc: false, more: false, allf: false, show: []};
+let stars = [];
+try { stars = JSON.parse(localStorage.getItem('fincon-stars') || '[]').filter(i => byId[i]); } catch {}
+const saveStars = () => { try { localStorage.setItem('fincon-stars', JSON.stringify(stars)); } catch {} };
+const picked = () => S.f.fd ? S.f.fd.split(',') : [];
+
+/* 領域：2 公告寫明收、1 只寫財務金融沒細分、0 都沒有 */
+function level(r) {
+  const p = picked();
+  return !p.length || p.some(k => r.tp.includes(k)) ? 2 : r.fin && p.some(k => FD[k].g === 0) ? 1 : 0;
+}
+/* 其他條件：1 符合、0 不符合、-1 公告沒寫清楚 */
+function test(r) {
+  const f = S.f, fm = r.fm || []; let vague = false;
+  if (f.end && r.e0 > f.end) return 0;
+  if (f.area && r.t !== 'abroad' && r.area !== f.area) return 0;
+  if (f.fit && !f.fit.includes(r.fit)) return 0;
+  if (f.zh && !r.lg.includes('zh')) return 0;
+  if (f.nomb && r.mb && !r.mbok) return 0;
+  if (f.q && !f.q.toLowerCase().split(/\s+/).every(w => r.txt.includes(w))) return 0;
+  if (f.fee && r.fee !== 0) {
+    if (r.usd) return 0;
+    if (r.fee == null) vague = true;
+    else if (f.fee === 'free' || r.fee > 1000) return 0;
+  }
+  if (f.mode && !fm.includes(f.mode)) {
+    if (f.mode === 'online' ? fm.length : fm.includes('oral') || fm.includes('poster')) return 0;
+    vague = true;
+  }
+  if (f.rev && !(f.rev === 'blind' ? r.rv === 'blind' : r.rv)) vague = true;
+  return vague ? -1 : 1;
+}
+const inTab = (r, t) => t === 'star' ? stars.includes(r.id) : r.t === t;
+const past = r => !isEst(r) && (r.d ? num(r.d) < TODAY : num(r.e0) < TODAY);
+const order = (x, y) => (past(x) - past(y)) || (x.d || '9').localeCompare(y.d || '9') || x.e0.localeCompare(y.e0);
+
+/* 每一場的時間點 */
+function points(r) {
+  const about = isEst(r), out = [];
+  for (const x of (about ? r.ldl : r.dl) || []) {
+    const d = addY(x[1], r.k);
+    out.push({d, k: x === r.main ? 'm' : 's', t: x[0], s: about ? '約 ' + xun(d) : mdw(d)});
+  }
+  if (r.nf) out.push({d: r.nf, k: 'n', t: '通知結果', s: mdw(r.nf)});
+  out.push({d: r.e0, k: 'e', t: '會期', s: r.levt ? '約 12 月' : about ? '約 ' + xun(r.e0) : span(r.e0, r.e1)});
+  return out.sort((x, y) => x.d.localeCompare(y.d));
+}
+const AX0 = ym(iso(TODAY));
+function strip(r) {
+  const pts = points(r), s = el('div', 'mon'), n = S.tab === 'open' || S.tab === 'abroad' ? 10 : 13;
+  s.setAttribute('role', 'img');
+  s.setAttribute('aria-label', pts.map(p => p.t + ' ' + p.s).join('，'));
+  const m0 = r.d ? ym(r.d) : 1e9, e0 = ym(r.e0), e1 = ym(r.e1), also = pts.filter(p => p.k === 's').map(p => ym(p.d));
+  for (let i = 0; i < n; i++) {
+    const c = AX0 + i, main = c === m0, ev = c >= e0 && c <= e1;
+    s.append(el('i', main && ev ? 'm e' : main ? 'm' : ev ? 'e' : also.includes(c) ? 's' : c > m0 && c < e0 ? 'p' : '', c % 12 + 1));
+  }
+  return s;
+}
+
+/* 文字片段 */
+const FM = {oral: '口頭', poster: '海報', online: '線上', onsite: '現場'};
+const old = r => isEst(r) && r.fee != null ? '上屆' : '';
+function fee(r) {
+  if (r.fs) return old(r) && !r.fs.startsWith('免') ? '上屆 ' + r.fs : r.fs;
+  if (r.fee === 0) return old(r) + '免費';
+  if (r.fee != null) return (old(r) ? '上屆 ' : '') + 'NT$' + r.fee.toLocaleString('en-US');
+  const t = r.feet || '';
+  return t.includes('依會員') ? '費用依會員身分' : t.includes('要繳費') ? '要繳費，金額不明' : t.includes('還沒公布') ? '費用還沒公布' : t.includes('沒寫') ? '費用沒寫' : '費用沒查到';
+}
+const form = r => (r.fm || []).length ? r.fm.map(x => FM[x]).join('、') + '發表' : '形式沒寫';
+const rev = r => r.rv === 'blind' ? '匿名審查' : r.rv ? '有審查' : '審查沒查到';
+const lang = r => r.lg.includes('zh') ? '可用中文' : '限英文';
+const FIT = {A: '財經主場', B: '有財金子題', C: '沒明列財金'};
+const src = r => (r.ln || [])[0]?.[1] || '';
+const own = r => r.tp.filter(k => FD[k].g === 0).length;
+const general = r => own(r) ? '其他財金題目也收' : '財務金融（不分細項）';
+const allTags = r => [...r.tp.map(k => FD[k].name), ...(r.fin ? [general(r)] : [])];
+
+const narrow = matchMedia('(max-width:679px)');
+function tags(r) {
+  const p = picked(), hit = r.tp.filter(k => p.includes(k)), box = el('ul', 'tags'), n = narrow.matches ? 4 : 6;
+  let rest = r.tp.filter(k => !hit.includes(k) && k !== 'mgmt');
+  const L = [...hit.map(k => [k, 'm']), ...rest.map(k => [k, ''])], g = r.fin ? 1 : 0;
+  if (L.length + g < 2 && r.tp.includes('mgmt') && !hit.includes('mgmt')) L.push(['mgmt', '']);
+  const show = L.length + g > n + 1 ? L.slice(0, n - g) : L;
+  for (const [k, c] of show) { const t = el('li', c, icon(k), FD[k].name); t.title = FD[k].note; box.append(t); }
+  if (g) box.append(el('li', 'g' + (level(r) === 1 ? ' m' : ''), general(r)));
+  if (show.length < L.length) box.append(el('li', 'n', '還有 ' + (L.length - show.length) + ' 個領域'));
+  return box;
+}
+
+function when(r) {
+  const w = el('div', 'when');
+  if (!r.d) { w.append(el('p', 'd about', '日期不明'), el('p', 'w', r.dlt || '')); return w; }
+  if (isEst(r)) {
+    const m = r.main;
+    w.append(el('p', 'd about', el('span', 'nb', '約 ' + P(r.d)[1] + ' 月'), el('span', 'nb', xun(r.d).slice(-2) + (r.ext ? '前' : ''))),
+      el('p', 'w', el('span', 'nb', '上屆' + (r.ext ? '延長後 ' : ' ') + md(m[1]) + (r.k > 1 ? '（' + P(m[1])[0] + '）' : '') + (m[4] ? '，' : '')), m[4] ? el('span', 'nb', '延到 ' + md(m[4])) : ''));
+    if (num(r.d) + 10 < TODAY) w.append(el('p', 'left', '可能已截稿'));
+    else if (r.look && num(r.look) <= TODAY) w.append(el('p', 'left hot', '該公告了'));
+    else if (r.look) w.append(el('p', 'w', '約 ' + xun(r.look) + '公告'));
+    return w;
+  }
+  const n = num(r.d) - TODAY, c = clock(r.main[2]);
+  w.append(el('p', 'd', md(r.d)), el('p', 'w', el('span', 'nb', '週' + wd(r.d) + c + '　'), el('span', 'nb', r.main[0])));
+  w.append(el('p', 'left' + (n >= 0 && n <= 14 ? ' hot' : ''), n < 0 ? '已截稿' : n === 0 ? '今天截止' : n === 1 ? '明天截止' : '剩 ' + n + ' 天'));
+  return w;
+}
+
+function row(r) {
+  const n = el('article', 'row' + (isEst(r) ? ' est' : '') + (past(r) ? ' past' : '')); n.id = 'r-' + r.id;
+  const meta = el('ul', 'meta', ...[['pin', r.city], ['coin', fee(r)], [(r.fm || [])[0] === 'online' ? 'screen' : 'mic', form(r)], ['shield', rev(r)], ['lang', lang(r)]]
+    .map(([k, t]) => el('li', /沒寫|沒查到|沒公布|不明/.test(t) ? 'u' : '', icon(k), t)));
+  const body = el('div', 'body', el('h3', '', r.s, r.fit === 'B' ? '' : el('span', 'fit ' + r.fit, FIT[r.fit])),
+    el('p', 'full', r.n + (r.ed ? '（上屆是' + r.ed + '）' : '')), meta, r.tp.length || r.fin ? tags(r) : '', el('p', 'say', r.key));
+  if (r.warn) body.append(el('p', 'warn', icon('warn'), r.warn));
+  else if (r.weak) body.append(el('p', 'warn', icon('warn'), '只看到搜尋摘要或轉載，沒讀到原公告。'));
+  if (r.up) body.append(el('p', 'up', el('b', '', md(r.up[0]) + ' 更新'), r.up[2]));
+  const dates = el('ul', 'dates', ...points(r).filter(p => p.k === 's' || p.k === 'e').map(p => el('li', p.k, p.t + ' ' + (p.k === 'e' ? p.s : p.s.replace(/（.*/, '')))));
+  const nm = el('button', 'nm', '日期、規定、連結', icon('down'));
+  nm.type = 'button'; nm.id = 'n-' + r.id; nm.dataset.act = 'show'; nm.dataset.id = r.id;
+  nm.setAttribute('aria-label', r.s + '的日期、規定、連結'); nm.setAttribute('aria-expanded', 'false'); nm.setAttribute('aria-controls', 'p-' + r.id);
+  const st = el('button', 'star', icon('star')); st.type = 'button'; st.id = 's-' + r.id; st.dataset.act = 'star'; st.dataset.id = r.id;
+  st.setAttribute('aria-pressed', stars.includes(r.id)); st.setAttribute('aria-label', '收藏 ' + r.s);
+  const p = el('div', 'panel'); p.id = 'p-' + r.id; p.hidden = true;
+  n.append(el('div', 'tk', when(r), body, el('div', 'time', strip(r), dates, nm), st), p);
+  if (S.show.includes(r.id)) show(n, r, true);
+  return n;
+}
+
+/* 行事曆 */
+const flat = s => s.replaceAll('-', '');
+function gcal(title, d, time, r, d2) {
+  let dates = flat(d) + '/' + flat(iso(num(d2 || d) + 1));
+  if (/^\d\d:\d\d$/.test(time || '')) {
+    const [h, m] = time.split(':').map(Number), hm = v => String(v / 60 | 0).padStart(2, 0) + String(v % 60).padStart(2, 0) + '00';
+    dates = flat(d) + 'T' + hm(h * 60 + m - 30) + '/' + flat(d) + 'T' + hm(h * 60 + m);
+  }
+  return 'https://calendar.google.com/calendar/render?' + new URLSearchParams({action: 'TEMPLATE', text: title, dates, ctz: 'Asia/Taipei', details: r.n + '\n' + src(r), location: d2 !== undefined ? [r.v, r.city].filter(Boolean).join('，') : ''});
+}
+
+function show(node, r, on) {
+  const p = node.querySelector('.panel'), b = node.querySelector('.nm');
+  b.setAttribute('aria-expanded', on); p.hidden = !on; node.classList.toggle('open', on);
+  if (!on || p.childElementCount) return;
+  const tl = el('ol', 'tl');
+  const line = (cls, when, what, note, href, text) => {
+    const l = el('li', cls, el('b', '', when), el('span', '', what));
+    if (note) l.append(el('small', '', note));
+    if (href) l.append(((x) => { x.prepend(icon('cal')); return x; })(a(href, text || '加到 Google 日曆')));
+    tl.append(l);
+  };
+  const soon = d => num(d) >= TODAY;
+  if (isEst(r)) {
+    if (r.ann) line('o', P(r.ann)[0] + '/' + md(r.ann), '公告', r.annt, r.look > iso(TODAY) ? gcal('看公告了沒：' + r.s, r.look, '', r) : '', '在 ' + md(r.look) + ' 提醒我看公告');
+    for (const x of r.ldl || []) line(x === r.main ? 'm' : '', ymdw(x[1]), x[0] + '截止', [clock(x[2]), x[4] ? '後來延到 ' + mdw(x[4]) : r.ext && x === r.main ? '這是延長後的日期' : ''].filter(Boolean).join('，'));
+    if (r.dlt) line('m', '截稿', r.dlt);
+    line('e', r.levt ? '會期' : P(r.lev[0])[0] + '/' + span(r.lev[0], r.lev[1]), r.levt || '會期', r.yrs);
+    if (!r.ann && r.d && num(r.d) - 45 > TODAY) line('o', '公告時間不明', '', '', gcal('看公告了沒：' + r.s, iso(num(r.d) - 45), '', r), '在 ' + md(iso(num(r.d) - 45)) + ' 提醒我看公告');
+  } else {
+    if (r.dlt) line('m', '截稿', r.dlt);
+    const L = [...(r.dl || []).map(x => ({d: x[1], t: x[0] + '截止', time: x[2], c: x === r.main ? 'm' : ''})), ...(r.nf ? [{d: r.nf, t: '通知審查結果', no: 1, c: 'o'}] : []), {d: r.e0, ev: 1}].sort((x, y) => x.d.localeCompare(y.d));
+    for (const x of L) x.ev ? line('e', P(r.e0)[0] + '/' + span(r.e0, r.e1), '會期', r.evn, soon(r.e0) ? gcal('發表：' + r.s, r.e0, '', r, r.e1) : '')
+      : line(x.c, ymdw(x.d), x.t, clock(x.time), !x.no && soon(x.d) ? gcal('截稿：' + r.s + '（' + x.t.replace('截止', '') + '）', x.d, x.time, r) : '');
+    if (r.nft) line('o', r.nft, '通知審查結果');
+  }
+  const dl = el('dl', 'facts'), fact = (k, v) => { if (v) dl.append(el('dt', '', k), el('dd', '', v)); };
+  fact('主辦', r.o); fact('地點', r.v); fact('費用', r.feet); fact('形式', r.fmt);
+  fact('語言', r.lgt || (r.lg.length > 1 ? '中文或英文' : r.lg[0] === 'zh' ? '中文' : '限英文'));
+  fact('審查', r.rvt); fact('學生', r.stt); fact('會員', r.mb || '沒有會員規定'); fact('篇幅', r.pg); fact('證明出版', r.pub);
+  fact('領域', allTags(r).join('、')); fact('徵稿主題', r.topic); fact('財經比重', FIT[r.fit]);
+  const ct = el('dd', '', r.ct || '');
+  if (r.mail) { if (r.ct) ct.append(el('br')); ct.append(a('mailto:' + r.mail, r.mail)); }
+  if (r.ct || r.mail) dl.append(el('dt', '', '聯絡'), ct);
+
+  const nt = el('ul', 'notes'), same = isEst(r) ? [] : R.filter(o => o !== r && !isEst(o) && !past(o) && o.e0 <= r.e1 && o.e1 >= r.e0);
+  if (same.length) nt.append(el('li', '', '和' + (/^[A-Za-z]/.test(same[0].s) ? ' ' : '') + same.map(o => o.s + '（' + span(o.e0, o.e1).replace(/（.*/, '') + '）').join('、') + '撞期，只能選一場。'));
+  for (const t of r.nt || []) nt.append(el('li', '', t));
+  const lk = el('p', 'links'); for (const [t, u] of r.ln || []) { const x = a(u, t); x.prepend(icon('link')); lk.append(x); }
+  const cp = el('button', 'btn', icon('copy'), el('span', '', '複製這一場')); cp.type = 'button'; cp.dataset.act = 'copy'; cp.dataset.id = r.id;
+  p.append(el('div', '', el('h4', '', isEst(r) ? '上屆的日期' : '日期'), tl), el('div', '', el('h4', '', isEst(r) ? '上屆的投稿規定' : '投稿規定'), dl),
+    el('div', '', el('h4', '', nt.childElementCount ? '注意事項和連結' : '連結'), nt.childElementCount ? nt : '', lk, cp, el('p', 'chk', '查核日 ' + slash(seen(r)))));
+}
+
+/* 複製與匯出 */
+function plain(r) {
+  const L = [r.s + '｜' + r.n, '主辦：' + r.o + '（' + r.city + '）'];
+  if (isEst(r)) L.push('推估截稿：約 ' + (r.d ? xun(r.d) + (r.ext ? '前' : '') : '不明') + (r.main ? '（上屆' + (r.ext ? '延長後 ' : ' ') + ymdw(r.main[1]) + '）' : ''), '推估會期：約 ' + xun(r.e0));
+  else L.push('截稿：' + ((r.dl || []).map(x => ymdw(x[1]) + clock(x[2]) + ' ' + x[0]).join('；') || r.dlt), '會期：' + P(r.e0)[0] + '/' + span(r.e0, r.e1));
+  L.push('領域：' + allTags(r).join('、'), '費用：' + r.feet, '連結：' + src(r));
+  return L.join('\n');
+}
+const CHKED = d => '\n\n（' + slash(d) + ' 查核，送出前請再看官網）';
+async function copy(btn, text, tail) {
+  const lab = btn.querySelector('span') || btn, was = lab.dataset.was || lab.textContent; lab.dataset.was = was;
+  try { await navigator.clipboard.writeText(text + tail); lab.textContent = '已複製'; setTimeout(() => { lab.textContent = was; }, 1600); }
+  catch { let t = btn.parentNode.querySelector('textarea'); if (!t) { t = el('textarea'); t.setAttribute('aria-label', '請手動複製'); btn.after(t); } t.value = text + tail; t.focus(); t.select(); }
+}
+const starred = () => R.filter(r => stars.includes(r.id)).sort(order);
+function icsText() {
+  const esc = s => String(s).replace(/[\\;,]/g, '\\$&').replace(/\n/g, '\\n'), enc = new TextEncoder();
+  const fold = s => { let out = '', n = 0; for (const c of s) { const k = enc.encode(c).length; if (n + k > 73) { out += '\r\n '; n = 1; } out += c; n += k; } return out; };
+  const stamp = new Date().toISOString().replace(/[-:]|\.\d+/g, ''), L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//fincon//zh-TW', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:研討會投稿'];
+  const add = (uid, title, d, time, d2, r, days) => {
+    L.push('BEGIN:VEVENT', 'UID:' + uid + '@fincon', 'DTSTAMP:' + stamp);
+    if (/^\d\d:\d\d$/.test(time || '')) {
+      const [h, m] = time.split(':').map(Number), at = new Date(num(d) * DAY + (h * 60 + m - 480) * 6e4), z = x => x.toISOString().replace(/[-:]|\.\d+/g, '');
+      L.push('DTSTART:' + z(new Date(at - 18e5)), 'DTEND:' + z(at));
+    } else L.push('DTSTART;VALUE=DATE:' + flat(d), 'DTEND;VALUE=DATE:' + flat(iso(num(d2 || d) + 1)));
+    L.push('SUMMARY:' + esc(title), 'DESCRIPTION:' + esc(r.n + '\n' + src(r)), 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(title), 'TRIGGER:-P' + days + 'D', 'END:VALARM', 'END:VEVENT');
+  };
+  for (const r of starred()) {
+    if (isEst(r)) { const d = r.look || (r.d ? iso(num(r.d) - 45) : ''); if (d && num(d) >= TODAY) add(r.id + '-look', '看公告了沒：' + r.s, d, '', '', r, 0); continue; }
+    (r.dl || []).forEach((x, i) => add(r.id + '-' + i, '截稿：' + r.s + '（' + x[0] + '）', x[1], x[2], '', r, 3));
+    add(r.id + '-ev', '發表：' + r.s, r.e0, '', r.e1, r, 7);
+  }
+  L.push('END:VCALENDAR');
+  return L.map(fold).join('\r\n') + '\r\n';
+}
+
+/* 投影幕上的截稿月份圖：只排還能投的；一個月超過 5 場，多的收成 +N */
+const CAP = '點數字，看那天截稿的是哪一場', UP = R.filter(r => r.t === 'open' && r.d && num(r.d) >= TODAY).sort((x, y) => x.d.localeCompare(y.d));
+let drawn;
+function chart() {
+  if (!UP.length) {
+    if (drawn) return; drawn = 1; $('cols').hidden = $('mlab').hidden = true;
+    const b = el('button', 'txt', '看還沒公告的推估時間'); b.type = 'button'; b.addEventListener('click', () => { go('est', true); scroll(document.querySelector('.band')); });
+    $('cap').append('現在沒有還能投的場次。', b); return;
+  }
+  const m0 = ym(UP[0].d), m1 = Math.min(ym(UP.at(-1).d), m0 + 6), hit = r => level(r) === 2 && okay(r), cols = [];
+  for (let c = m0; c <= m1; c++) {
+    const M = UP.filter(r => ym(r.d) === c), H = M.filter(hit), over = H.length > 5;
+    cols.push([c, over ? H.slice(0, 4) : [...H, ...M.filter(r => !hit(r)).slice(0, 5 - H.length)].sort((x, y) => x.d.localeCompare(y.d)), over ? H.slice(4) : []]);
+  }
+  const key = JSON.stringify(cols.map(([c, L, O]) => [c, L.map(r => r.id + (hit(r) ? 1 : 0)), O.length])); if (key === drawn) return;
+  drawn = key; $('cap').textContent = CAP;
+  const cell = (r, cls, t, name) => { const b = el('button', cls, t); b.type = 'button'; b.dataset.go = r.id; b.setAttribute('aria-label', name); return b; };
+  $('cols').replaceChildren(...cols.map(([c, L, O]) => el('div', '', ...L.map(r => cell(r, !hit(r) ? 'dim' : r === UP[0] || num(r.d) - TODAY <= 14 ? 'hot' : '', P(r.d)[2], md(r.d) + ' 截稿：' + r.s)), O.length ? cell(O[0], 'more', '+' + O.length, c % 12 + 1 + ' 月還有 ' + O.length + ' 場') : '')));
+  $('mlab').replaceChildren(...cols.map(([c]) => el('span', '', c % 12 + 1 + ' 月')));
+}
+const say = e => { const b = e.target.closest?.('[data-go]'), r = b && byId[b.dataset.go]; if (UP.length) $('cap').textContent = !r ? CAP : b.className === 'more' ? b.getAttribute('aria-label') : md(r.d) + ' ' + r.s + '：' + r.main[0]; };
+for (const t of ['pointerover', 'focusin']) $('cols').addEventListener(t, say);
+$('cols').addEventListener('pointerleave', say); $('cols').addEventListener('focusout', () => { if (UP.length) $('cap').textContent = CAP; });
+
+/* 會期選單：從最近一場的月份往後排六個月 */
+const EV = R.filter(r => r.t === 'open' && num(r.e1) >= TODAY).map(r => ym(r.e0)), E0 = EV.length ? Math.min(...EV) : AX0;
+for (let c = E0; c < E0 + 6; c++) $('f-end').append(new Option(c % 12 + 1 + ' 月底前發表', new Date(Date.UTC(c / 12 | 0, c % 12 + 1, 0)).toISOString().slice(0, 10)));
+
+/* 領域方塊 */
+const cut = s => { const i = s.indexOf('與'), n = el('span', '', i > 0 ? s.slice(0, i) : s); if (i > 0) n.append(el('wbr'), s.slice(i).replace(' ', '\u00a0')); return n; };
+const tile = (id, ic, name, note) => { const b = el('button', 'tile', icon(ic), cut(name), el('b')); b.type = 'button'; b.id = id; if (note) b.title = note; return b; };
+$('fields').append(...D.groups.map((g, i) => {
+  const box = el('div', 'tiles');
+  if (!i) box.append(tile('fd-', 'all', '全部領域'));
+  for (const [k, name, gi, note] of D.fields) if (gi === i) box.append(tile('fd-' + k, k, name, note));
+  if (!i) { const m = tile('allf', 'more', '其他領域'); m.lastChild.remove(); box.append(m); }
+  return el('div', 'fg', el('h3', '', g), box);
+}));
+
+/* 畫面 */
+const TRK = D.tracker.filter(x => num(x[2]) >= TODAY);
+const INTRO = {
+  est: '這些場次例年會辦，但新一屆還沒公告。時間照上一屆推估，只能用來排計畫，不能當成截稿日。',
+  abroad: '多半要用英文發表。出國可以申請國科會補助，規定寫在頁面下方。',
+  star: '收藏只存在這台裝置的瀏覽器裡。'
+};
+const TAB = {open: '可以投', est: '還沒公告', abroad: '國外'};
+const okay = r => { const t = test(r); return t > 0 || (S.inc && t); };
+function render() {
+  const f = S.f, used = KEYS.filter(k => f[k]), p = picked(), names = p.map(k => FD[k].name).join('、').replace(/、(?!.*、)/, '或');
+  const count = t => R.filter(r => inTab(r, t) && (t === 'star' || (level(r) === 2 && okay(r)))).length;
+  for (const b of document.querySelectorAll('[data-tab]')) { const t = b.dataset.tab; b.setAttribute('aria-pressed', t === S.tab); b.lastChild.textContent = count(t); }
+  for (const k of KEYS) { const i = $('f-' + k); if (i.type === 'checkbox') i.checked = f[k]; else { if (i.value !== f[k]) i.value = f[k]; i.classList.toggle('on', !!f[k] && k !== 'q'); } }
+  const deep = used.filter(k => k !== 'q' && k !== 'end').length;
+  $('more').lastChild.textContent = '篩選' + (deep ? '（' + deep + '）' : ''); $('more').classList.toggle('on', deep > 0);
+  $('more').setAttribute('aria-expanded', S.more); $('filters').classList.toggle('open', S.more);
+  $('fields').classList.toggle('all', S.allf); $('tofilter').classList.toggle('on', used.length + p.length > 0);
+  const base = R.filter(okay);
+  for (const [k] of [[''], ...D.fields]) {
+    const b = $('fd-' + k), n = k ? base.filter(r => r.tp.includes(k)).length : base.length;
+    b.setAttribute('aria-pressed', k ? p.includes(k) : !p.length); b.lastChild.textContent = n; b.classList.toggle('zero', !n);
+  }
+  chart();
+  $('intro').textContent = INTRO[S.tab] || ''; $('intro').hidden = !INTRO[S.tab];
+
+  const star = S.tab === 'star', all = R.filter(r => inTab(r, S.tab)), fit = star ? all : all.filter(r => level(r) === 2), gen = star ? [] : all.filter(r => level(r) === 1);
+  const rows = (star ? fit : fit.filter(okay)).sort(order), more = gen.filter(okay).sort(order), vague = star || S.inc ? [] : [...fit, ...gen].filter(r => test(r) < 0);
+  const hint = $('hint'); hint.replaceChildren();
+  if ((used.length || p.length) && !star) {
+    const go2 = el('div', 'acts'), btn = (id, t) => { const b = el('button', 'txt', t); b.type = 'button'; b.id = id; return b; };
+    if (p.length) {
+      hint.append(rows.length ? (used.length ? '符合條件、又寫明收' : '寫明收') : used.length ? '沒有場次符合條件、又寫明收' : '沒有一場寫明收', el('b', '', names), rows.length ? '的有 ' + rows.length + ' 場。' : '。');
+      const other = Object.keys(TAB).filter(t => t !== S.tab && count(t));
+      if (!rows.length) for (const t of other) { const b = btn('to-' + t, '看' + TAB[t] + '的 ' + count(t) + ' 場'); b.className = 'btn'; b.dataset.to = t; go2.append(b); }
+    } else hint.append('符合的有 ' + rows.length + ' 場。');
+    if (vague.length) hint.append('另外 ' + vague.length + ' 場的公告沒寫費用、形式或審查，沒有列出。', btn('inc', '一起列出'));
+    else if (S.inc && [...fit, ...gen].some(r => test(r) < 0)) hint.append('公告沒寫清楚的也列在下面。', btn('inc', '只列確定符合的'));
+    hint.append(btn('clear', '清除條件')); if (go2.childElementCount) hint.append(go2);
+  }
+  hint.hidden = !hint.childNodes.length;
+  $('staracts').hidden = !star || !rows.length;
+
+  const out = []; let g = '';
+  for (const r of rows) {
+    const [y, m] = r.d ? P(r.d) : [];
+    const h = past(r) ? '已截稿' : !r.d ? '截稿日還不知道' : S.tab === 'est' ? '約 ' + m + ' 月截稿' : star ? y + ' 年 ' + m + ' 月' : rows.length > 20 ? m + ' 月截稿' : '';
+    if (h !== g) { g = h; if (h) out.push(el('h2', 'gh', h)); }
+    out.push(row(r));
+  }
+  if (more.length) out.push(el('h2', 'gh', '另外 ' + more.length + ' 場收財務金融'), el('p', 'gn', '公告沒有點名' + names + '，但寫了財務金融或財務管理，通常也收。不確定就先寫信問主辦單位。'), ...more.map(row));
+  if (!rows.length && !more.length && (star || !p.length)) out.push(el('p', 'none', star ? '還沒有收藏。按票券右上角的星號，就會集中到這裡，可以一起複製或匯出到行事曆。' : '沒有確定符合的場次，放寬條件再試試。'));
+  $('list').replaceChildren(...out);
+  $('x-abroad').hidden = S.tab !== 'abroad' || !TRK.length; $('x-est').hidden = S.tab !== 'est' || !D.lost.length;
+}
+function go(tab, push) {
+  S.tab = tab; render();
+  if (push) try { history.replaceState(null, '', '#' + HASH[tab]); } catch {}
+}
+narrow.addEventListener('change', render);
+const calm = matchMedia('(prefers-reduced-motion:reduce)');
+const scroll = n => n.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'start'});
+function clearAll() { S.f = {...F0}; S.inc = false; $('f-q').value = ''; }
+function jump(id) {
+  if (S.tab !== byId[id].t) go(byId[id].t, true);
+  if (!$('r-' + id)) { clearAll(); render(); }
+  const n = $('r-' + id); if (!S.show.includes(id)) S.show.push(id);
+  show(n, byId[id], true); scroll(n); $('n-' + id).focus({preventScroll: true});
+}
+
+/* 事件 */
+$('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) { go(b.dataset.tab, true); const top = document.querySelector('.band'); if (top.getBoundingClientRect().top < 0) top.scrollIntoView(); } });
+addEventListener('hashchange', () => { const t = Object.keys(HASH).find(k => '#' + HASH[k] === location.hash); if (t && t !== S.tab) go(t); });
+for (const k of KEYS) {
+  const i = $('f-' + k), box = i.type === 'checkbox';
+  i.addEventListener(k === 'q' ? 'input' : 'change', () => { S.f[k] = box ? i.checked : i.value.trim(); render(); });
+}
+$('more').addEventListener('click', () => { S.more = !S.more; $('more').setAttribute('aria-expanded', S.more); $('filters').classList.toggle('open', S.more); });
+$('cols').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) jump(b.dataset.go); });
+$('fields').addEventListener('click', e => {
+  const b = e.target.closest('.tile'); if (!b) return;
+  if (b.id === 'allf') { S.allf = true; $('fields').classList.add('all'); $('fields').querySelectorAll('.tile')[7].focus({preventScroll: true}); return; }
+  const k = b.id.slice(3), p = picked();
+  S.f.fd = !k ? '' : (p.includes(k) ? p.filter(x => x !== k) : [...p, k]).join(',');
+  render();
+});
+$('tofilter').addEventListener('click', () => { scroll($('pick')); $('fd-').focus({preventScroll: true}); });
+$('hint').addEventListener('click', e => {
+  if (e.target.id === 'inc') { S.inc = !S.inc; render(); $('inc')?.focus(); }
+  if (e.target.id === 'clear') { clearAll(); render(); $('t-' + S.tab).focus(); }
+  if (e.target.dataset.to) { go(e.target.dataset.to, true); $('t-' + S.tab).focus(); }
+});
+$('list').addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const r = byId[b.dataset.id], n = b.closest('.row');
+  if (b.dataset.act === 'show') { const on = b.getAttribute('aria-expanded') !== 'true'; S.show = S.show.filter(i => i !== r.id); if (on) S.show.push(r.id); show(n, r, on); }
+  if (b.dataset.act === 'copy') copy(b, plain(r), CHKED(seen(r)));
+  if (b.dataset.act === 'star') {
+    const on = !stars.includes(r.id); stars = stars.filter(i => i !== r.id); if (on) stars.push(r.id); saveStars();
+    if (S.tab === 'star') { render(); ($('list').querySelector('.star') || $('t-star')).focus(); }
+    else { b.setAttribute('aria-pressed', on); $('t-star').lastChild.textContent = stars.length; }
+  }
+});
+$('copyall').addEventListener('click', e => copy(e.currentTarget, starred().map(plain).join('\n\n'), CHKED(starred().map(seen).sort()[0])));
+$('askcopy').addEventListener('click', e => copy(e.currentTarget, '您好，想請問研討會發表的畢業規定：\n' + [...$('asks').children].map((x, i) => i + 1 + '. ' + x.textContent.trim()).join('\n'), ''));
+
+/* 固定區塊 */
+$('tracker').append(...TRK.map(([n, c, d, e]) => el('li', '', el('b', '', md(d)), el('span', '', n), el('small', '', c + '，會期 ' + e))));
+$('lost').append(...D.lost.map(([n, t]) => el('li', '', el('span', '', n), el('small', '', t))));
+$('l-skip').append(...D.skip.map(([n, t, u]) => el('li', '', u ? a(u, n) : n, '：' + t)));
+$('rules').append(...D.rules.map(([k, h, t, l, u]) => el('li', '', icon(k), el('h3', '', h), el('p', '', t, u ? a(u, l) : ''))));
+$('log').append(...D.log.slice(0, 10).map(([d, id, t]) => el('li', '', el('b', '', md(d)), el('span', '', (byId[id] ? byId[id].s + '：' : '') + t))));
+
+/* 上次更新：太久沒更新要講出來 */
+const stale = TODAY - num(D.chk);
+$('upd').textContent = '上次是 ' + slash(D.chk) + (stale > 6 ? '，已經 ' + stale + ' 天沒更新。' : '。'); $('upd').classList.toggle('old', stale > 6);
+const fresh = D.log.filter(x => byId[x[1]] && x[0] === D.log[0][0] && TODAY - num(x[0]) <= 14);
+if (fresh.length) {
+  const ids = [...new Set(fresh.map(x => x[1]))];
+  $('news').append(el('span', '', md(fresh[0][0]) + ' 更新了 ' + ids.length + ' 場'), ...ids.slice(0, 6).map(i => { const b = el('button', 'txt', byId[i].s); b.type = 'button'; b.dataset.go = i; return b; }));
+  $('news').hidden = false; $('news').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) jump(b.dataset.go); });
+}
+
+/* 標題字型：依實際用到的字向 Google Fonts 要，新增場次不用改頁面 */
+const chars = [...new Set([...document.querySelectorAll('h1,h2,h3,.tabs')].map(x => x.textContent).join('') + R.map(r => r.s).join('') + D.groups.join('') + '約截稿日期不明還不知道已另外場收財務金融注意事項和連結上屆的投稿規定年月上中下旬前0123456789/')].filter(c => c > ' ').sort().join('');
+const font = el('link'); font.rel = 'stylesheet'; font.href = 'https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&display=swap&text=' + encodeURIComponent(chars); document.head.append(font);
+
+/* 行事曆檔：claude.ai 用它的下載功能，其他網站用瀏覽器自己的下載 */
+const canSave = save => {
+  $('ics').hidden = false;
+  $('ics').addEventListener('click', async e => { const b = e.currentTarget.lastElementChild, was = '下載行事曆檔（.ics）'; try { await save('研討會投稿.ics', icsText()); b.textContent = '已下載'; } catch { b.textContent = '沒有下載'; } setTimeout(() => { b.textContent = was; }, 1800); });
+};
+if (window.claude) window.claude.use?.('downloads')?.then(dl => { if (dl) canSave((filename, data) => dl.save({filename, data})); }).catch(() => {});
+else canSave((name, text) => {
+  const x = a(URL.createObjectURL(new Blob([text], {type: 'text/calendar;charset=utf-8'})), ''); x.download = name;
+  document.body.append(x); x.click(); x.remove(); setTimeout(() => URL.revokeObjectURL(x.href), 6e4);
+});
+
+function start(d) {
+  if (d && d.tab) { S = {...S, ...d, f: {...F0, ...d.f}}; $('f-q').value = S.f.q; }
+  else { const t = Object.keys(HASH).find(k => '#' + HASH[k] === location.hash); if (t) S.tab = t; }
+  render();
+}
+window.claude?.hot?.snapshot(() => S);
+if (window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
+};
+/* 累積瀏覽人次：由 GoatCounter 計算，網站代號寫在 <meta name="goatcounter">。claude.ai 和本機測試不計 */
+const GC = document.querySelector('meta[name=goatcounter]')?.content;
+if (GC && location.protocol === 'https:' && !window.claude) {
+  const s = el('script'), url = 'https://' + GC + '.goatcounter.com/count';
+  const put = (t, off) => { $('hitn').textContent = t; $('hits').classList.toggle('off', off); $('hits').hidden = false; };
+  s.async = true; s.crossOrigin = 'anonymous'; s.dataset.goatcounter = url; s.src = 'https://gc.zgo.at/count.v5.js';
+  s.integrity = 'sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ'; document.head.append(s);
+  fetch(url + 'er/TOTAL.json').then(r => r.json()).then(d => put((+d.count.replace(/\D/g, '')).toLocaleString('en-US'), false)).catch(() => put('讀不到，可能被廣告阻擋程式擋住了', true));
+}
+fetch('data.json').then(r => { if (!r.ok) throw Error('data.json ' + r.status); return r.json(); }).then(boot).catch(e => {
+  console.error(e); $('list').replaceChildren(el('p', 'none', '清單沒有載入成功，請重新整理頁面。'));
+});
+}
+</script>
+</body>
+</html>
