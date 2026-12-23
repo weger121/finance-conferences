@@ -960,14 +960,15 @@ function start(d) {
 window.claude?.hot?.snapshot(() => S);
 if (window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data ?? {});
 };
-/* 累積瀏覽人次：由 GoatCounter 計算，網站代號寫在 <meta name="goatcounter">。claude.ai 和本機測試不計 */
+/* 累積瀏覽人次：由 GoatCounter 計算，網站代號寫在 <meta name="goatcounter">。claude.ai 和本機測試不計。
+   start 是上線日，等於全部人次；公開數字約每 4 小時才更新，是 GoatCounter 的設計 */
 const GC = document.querySelector('meta[name=goatcounter]')?.content;
 if (GC && location.protocol === 'https:' && !window.claude) {
   const s = el('script'), url = 'https://' + GC + '.goatcounter.com/count';
   const put = (t, off) => { $('hitn').textContent = t; $('hits').classList.toggle('off', off); $('hits').hidden = false; };
   s.async = true; s.crossOrigin = 'anonymous'; s.dataset.goatcounter = url; s.src = 'https://gc.zgo.at/count.v5.js';
   s.integrity = 'sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ'; document.head.append(s);
-  fetch(url + 'er/TOTAL.json').then(r => r.json()).then(d => put((+d.count.replace(/\D/g, '')).toLocaleString('en-US'), false)).catch(() => put('讀不到，可能被廣告阻擋程式擋住了', true));
+  fetch(url + 'er/TOTAL.json?start=2026-12-23').then(r => r.json()).then(d => put((+d.count.replace(/\D/g, '')).toLocaleString('en-US'), false)).catch(() => put('讀不到，可能被廣告阻擋程式擋住了', true));
 }
 fetch('data.json').then(r => { if (!r.ok) throw Error('data.json ' + r.status); return r.json(); }).then(boot).catch(e => {
   console.error(e); $('list').replaceChildren(el('p', 'none', '清單沒有載入成功，請重新整理頁面。'));
