@@ -56,7 +56,7 @@ svg{display:block}
 .cap{font-size:15px;line-height:1.4;min-height:1.4em}
 .slide .cap{margin:0;color:#14152c;font-weight:600}
 .cap .txt{color:#212fc2;padding:4px 2px;min-height:32px}
-#upd.old{color:#a81a0c;font-weight:600}
+#upd.old{color:var(--redt);font-weight:600}
 .cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin-top:8px;border-bottom:2px solid #14152c}
 .cols div{display:flex;flex-direction:column-reverse;gap:4px;padding-bottom:4px;min-height:118px}
 .cols button{border:0;border-radius:6px;background:#ffcfc3;color:#8f1408;font:700 20px/1 var(--num);height:36px;padding:0;transition:transform .12s}
@@ -274,7 +274,8 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 .wrap{padding-inline:20px}
 .hall{padding:22px 0 92px}
 .slide{padding:26px 28px 34px;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:end}
-.slide h1{font-size:clamp(36px,5.4vw,50px)}
+.slide h1{font-size:clamp(38px,6vw,68px)}
+.slide>div:first-child{align-self:center}
 .cols div{min-height:176px}
 .crowd{height:128px}
 .pick{padding-top:36px;padding-bottom:32px}
@@ -339,7 +340,6 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 <div class="slide">
 <div>
 <h1><span class="nb">財金研討會</span><span class="nb">投稿清單</span></h1>
-<p>照截稿日排序，每三天重查一次，<span id="upd"></span>投稿前請以主辦單位的公告為準。</p>
 </div>
 <div>
 <p class="cap" id="cap" aria-live="polite"></p>
@@ -446,7 +446,7 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 </div>
 <div class="card">
 <h2>資料怎麼來</h2>
-<p>每三天先比對每一場的官方連結有沒有變動，再找新公告。當天連不上的官網，那一場的查核日會停在上一次讀到的日期。</p>
+<p>每三天比對每一場的官方連結，並找新公告，<span id="upd"></span>當天連不上的官網，那一場的查核日不會更新。</p>
 <p>「可以投」和「國外」的日期、費用、資格，來自主辦單位的公告、附件或官網。「還沒公告」是上一屆的資料，新一屆的日期和費用都可能改變。</p>
 <p>領域照徵稿公告、附件和海報寫的主題標，沒寫到的就不標。公告只寫「財務金融」或「財務管理」的，另外列成「不分細項」。</p>
 <p>只在系上轉寄、沒有對外公告的場次可能會漏掉。要登入 Google 才能看的表單，內容沒有確認過。</p>
