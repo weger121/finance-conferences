@@ -57,7 +57,6 @@ svg{display:block}
 .slide .cap{margin:0;color:#14152c;font-weight:600}
 .cap .txt{color:#212fc2;padding:4px 2px;min-height:32px}
 #upd.old{color:#a81a0c;font-weight:600}
-.slide .by{display:flex;flex-wrap:wrap;gap:0 18px;color:#14152c;font-size:15px;font-weight:600}
 .cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin-top:8px;border-bottom:2px solid #14152c}
 .cols div{display:flex;flex-direction:column-reverse;gap:4px;padding-bottom:4px;min-height:118px}
 .cols button{border:0;border-radius:6px;background:#ffcfc3;color:#8f1408;font:700 20px/1 var(--num);height:36px;padding:0;transition:transform .12s}
@@ -239,6 +238,7 @@ textarea{width:100%;min-height:160px;margin-top:8px;font:14px/1.6 var(--sans);co
 .card h3{font-size:19px;line-height:1.4;margin:22px 0 4px}
 .card p{color:var(--ink2);margin-top:8px}
 .card .notes li{font-size:16px;color:var(--ink2)}
+.card .by{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-weight:600}
 #log li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
 #log li:first-child{border-top:0}
 #log b{font:700 19px/1.35 var(--num)}
@@ -340,7 +340,6 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 <div>
 <h1><span class="nb">財金研討會</span><span class="nb">投稿清單</span></h1>
 <p>照截稿日排序，每三天重查一次，<span id="upd"></span>投稿前請以主辦單位的公告為準。</p>
-<p class="by"><span>建立人：Weger</span><span>協作工具：Claude Code</span></p>
 </div>
 <div>
 <p class="cap" id="cap" aria-live="polite"></p>
@@ -443,6 +442,7 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 <li>因為使用這份清單而錯過截稿、多付費用或有其他損失，整理者不負賠償責任。</li>
 <li>外部連結的內容由各網站負責。頁面不收集個人資料，收藏只存在你自己的瀏覽器裡。</li>
 </ul>
+<p class="by"><span>建立人：Weger</span><span>協作工具：Claude Code</span></p>
 </div>
 <div class="card">
 <h2>資料怎麼來</h2>
