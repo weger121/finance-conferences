@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap">
 <!-- 這裡只載入固定標題用到的字；場次短名的字由程式依 data.json 補上 -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&amp;display=swap&amp;text=0123456789%E4%B8%80%E4%B8%8D%E4%B9%8B%E4%BA%8B%E4%BA%9E%E4%BB%80%E4%BB%96%E4%BB%A5%E4%BB%B6%E4%BD%86%E4%BD%A0%E4%BE%86%E5%85%88%E5%85%8D%E5%85%AC%E5%85%B6%E5%88%B0%E5%89%8D%E5%8F%AF%E5%91%8A%E5%93%AA%E5%95%8F%E5%96%AE%E5%9B%9B%E5%9C%8B%E5%A0%B4%E5%A4%96%E5%AE%9A%E5%AF%AB%E5%BD%B1%E6%80%8E%E6%8A%95%E6%94%B6%E6%96%87%E6%96%99%E6%98%8E%E6%99%82%E6%9C%83%E6%9C%9F%E6%9F%A5%E6%AC%A1%E6%B2%92%E6%B4%B2%E6%B8%85%E7%9A%84%E7%9C%8B%E7%A0%94%E7%A8%8B%E7%A8%BF%E7%B3%BB%E8%81%B2%E8%97%8F%E8%A6%8F%E8%A8%8E%E8%AB%96%E8%B2%A1%E8%B2%AC%E8%B3%87%E8%BE%A6%E8%BF%91%E9%81%8E%E9%81%B8%E9%82%84%E9%87%91%E9%9F%BF%E9%BA%BC%EF%BC%8C%EF%BC%9F">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&amp;display=swap&amp;text=0123456789%E4%B8%80%E4%B8%8D%E4%B9%8B%E4%BA%8B%E4%BA%9E%E4%BB%80%E4%BB%96%E4%BB%A5%E4%BB%B6%E4%BD%86%E4%BD%A0%E4%BE%86%E5%85%88%E5%85%8D%E5%85%AC%E5%85%B6%E5%88%B0%E5%89%8D%E5%8F%AF%E5%91%8A%E5%93%AA%E5%95%8F%E5%96%AE%E5%9B%9B%E5%9C%8B%E5%A0%B4%E5%A4%96%E5%AE%9A%E5%AF%AB%E5%BD%B1%E6%80%8E%E6%8A%95%E6%94%B6%E6%96%87%E6%96%99%E6%98%8E%E6%99%82%E6%9C%83%E6%9C%9F%E6%9F%A5%E6%AC%A1%E6%B2%92%E6%B4%B2%E6%B8%85%E7%9A%84%E7%A0%94%E7%A8%8B%E7%A8%BF%E7%B3%BB%E8%81%B2%E8%97%8F%E8%A6%8F%E8%A8%8E%E8%AB%96%E8%B2%A1%E8%B2%AC%E8%B3%87%E8%BE%A6%E8%BF%91%E9%81%8E%E9%81%B8%E9%82%84%E9%87%91%E9%9F%BF%E9%BA%BC%EF%BC%8C%EF%BC%9F">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--ground:#fde8e1;--card:#fff;--ink:#14152c;--ink2:#474964;--ink3:#666884;--line:#e3e4ef;--ctl:#8486a3;--blue:#2432cf;--bluet:#212fc2;--tint:#e9ebff;--stub:#ffcfc3;--stub2:#fff1ec;--tile:#fff1ec;--red:#d32817;--redt:#a81a0c;--hall:#2432cf;--hall2:#1b279f;--hall3:#3848e8;--slide:#fff;--disp:"Chiron GoRound TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--num:"Barlow Condensed","Arial Narrow","PingFang TC","Microsoft JhengHei",sans-serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif;--x0:#f1f2f8;--x1:#dfe2ff;--x2:#ffdcd2;--x3:#ffcfc3;--x4:#dcdfff}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10112a;--ground:#181a3a;--card:#22254e;--ink:#f2f2fa;--ink2:#c3c5dc;--ink3:#a3a6c6;--line:#383c6d;--ctl:#7b7fae;--blue:#4a5af5;--bluet:#b3bcff;--tint:#30356e;--stub:#5a2a38;--stub2:#3b2a45;--tile:#22254e;--red:#d53826;--redt:#ffab9e;--hall:#1a2190;--hall2:#10155f;--hall3:#2831ad;--slide:#e9ebfb;--x0:#2c3060;--x1:#3b4285;--x2:#30356e;--x3:#2b2f62;--x4:#3d4388}}
@@ -238,9 +238,7 @@ textarea{width:100%;min-height:160px;margin-top:8px;font:14px/1.6 var(--sans);co
 .card p{color:var(--ink2);margin-top:8px}
 .card .notes li{font-size:16px;color:var(--ink2)}
 .card .by{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-weight:600}
-#l-skip li{padding:9px 0;border-bottom:1px solid var(--line)}
-#l-skip{columns:340px 2;column-gap:48px;margin-top:14px}#l-skip li{break-inside:avoid}
-footer{margin-top:64px;background:var(--hall);height:112px;position:relative;overflow:hidden}
+footer{background:var(--hall);height:112px;position:relative;overflow:hidden}
 footer svg{position:absolute;left:0;bottom:0;width:100%;height:84px}
 footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 .hits{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;color:#fff;font-weight:600;font-size:18px}
@@ -448,10 +446,6 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 </div>
 </div></section>
 
-<section class="sec wrap">
-<h2>看過但沒收</h2>
-<ul id="l-skip"></ul>
-</section>
 </main>
 <footer><div class="wrap hits" id="hits" hidden><span>累積瀏覽人次</span><b id="hitn"></b></div><svg viewBox="0 0 2400 84" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#v-seat" x="34" y="-48" style="--c:#12184f"/><use href="#v-seat" x="140" y="-48" style="--c:#12184f"/><use href="#v-seat" x="246" y="-48" style="--c:#12184f"/><use href="#v-seat" x="352" y="-48" style="--c:#12184f"/><use href="#v-seat" x="458" y="-48" style="--c:#12184f"/><use href="#v-seat" x="564" y="-48" style="--c:#12184f"/><use href="#v-seat" x="670" y="-48" style="--c:#12184f"/><use href="#v-seat" x="776" y="-48" style="--c:#12184f"/><use href="#v-seat" x="882" y="-48" style="--c:#12184f"/><use href="#v-seat" x="988" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1094" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1200" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1306" y="-48" style="--c:#e0402d"/><use href="#v-seat" x="1412" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1518" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1624" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1730" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1836" y="-48" style="--c:#12184f"/><use href="#v-seat" x="1942" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2048" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2154" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2260" y="-48" style="--c:#12184f"/><use href="#v-seat" x="2366" y="-48" style="--c:#12184f"/></svg></footer>
 
@@ -924,7 +918,6 @@ $('askcopy').addEventListener('click', e => copy(e.currentTarget, '您好，想�
 /* 固定區塊 */
 $('tracker').append(...TRK.map(([n, c, d, e]) => el('li', '', el('b', '', md(d)), el('span', '', n), el('small', '', c + '，會期 ' + e))));
 $('lost').append(...D.lost.map(([n, t]) => el('li', '', el('span', '', n), el('small', '', t))));
-$('l-skip').append(...D.skip.map(([n, t, u]) => el('li', '', u ? a(u, n) : n, '：' + t)));
 $('rules').append(...D.rules.map(([k, h, t, l, u]) => el('li', '', icon(k), el('h3', '', h), el('p', '', t, u ? a(u, l) : ''))));
 
 /* 上次更新：太久沒更新要講出來 */
