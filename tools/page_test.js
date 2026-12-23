@@ -14,7 +14,7 @@ const ok = (name, v, info) => { if (!v) { bad++; console.log('✗ ' + name, info
       const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); ok(t + ' 沒有超出螢幕', wide <= 0, wide);
       const odd = await p.$$eval('.row', L => L.filter(x => /undefined|NaN|null|\[object/.test(x.innerText)).map(x => x.id)); ok(t + ' 沒有怪字', !odd.length, odd);
     }
-    ok('查核日', (await p.textContent('#upd')).includes(D.chk.replaceAll('-', '/')), await p.textContent('#upd')); ok('更新紀錄', (await p.$$('#log li')).length === Math.min(10, D.log.length)); ok('免責聲明', (await p.$$('#disclaimer li')).length >= 5); ok('建立人和協作工具在免責聲明最後一行', /建立人：Weger.*協作工具：Claude Code/.test(await p.evaluate(() => document.querySelector('#disclaimer').lastElementChild.textContent))); ok('程式錯誤', !e.length, e);
+    ok('查核日', (await p.textContent('#upd')).includes(D.chk.replaceAll('-', '/')), await p.textContent('#upd')); ok('免責聲明', (await p.$$('#disclaimer li')).length >= 5); ok('建立人和協作工具在免責聲明最後一行', /建立人：Weger.*協作工具：Claude Code/.test(await p.evaluate(() => document.querySelector('#disclaimer').lastElementChild.textContent))); ok('程式錯誤', !e.length, e);
     await p.click('#t-open'); await p.evaluate(() => scrollTo(0, 0)); await p.screenshot({ path: path.join(DIR, 'work', w + '.png'), fullPage: w === 1240 }); await c.close();
   }));
   await b.close(); s.close(); console.log(bad ? '頁面測試沒過：' + bad + ' 項，不要更新線上頁面' : '頁面測試通過'); process.exit(bad ? 1 : 0);

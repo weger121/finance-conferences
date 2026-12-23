@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>財金研討會投稿清單</title>
-<meta name="claude:search" content="給財金系研究所學生用的研討會投稿清單，也是截稿日追蹤表和投稿行事曆。先選論文領域（公司理財、公司治理、投資、衍生性商品、金融科技、ESG、保險、會計、經濟等 19 種），再依會期、費用、語言、審查篩選；每一場列出截稿日、會期、費用、發表方式和投稿資格，可以收藏、複製或匯出到行事曆。資料每三天重查，頁尾有更新紀錄和免責聲明。藍色會場插圖開場，每一場是一張票券，紅色標截稿、藍色標會期。">
+<meta name="claude:search" content="給財金系研究所學生用的研討會投稿清單，也是截稿日追蹤表和投稿行事曆。先選論文領域（公司理財、公司治理、投資、衍生性商品、金融科技、ESG、保險、會計、經濟等 19 種），再依會期、費用、語言、審查篩選；每一場列出截稿日、會期、費用、發表方式和投稿資格，可以收藏、複製或匯出到行事曆。資料每三天重查，頁尾有免責聲明和資料來源說明。藍色會場插圖開場，每一場是一張票券，紅色標截稿、藍色標會期。">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="給財金系研究所學生用的研討會投稿清單：截稿日、會期、費用、投稿資格，每三天重查一次。可以依論文領域篩選、收藏、加到行事曆。">
 <meta name="author" content="Weger">
@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;display=swap">
 <!-- 這裡只載入固定標題用到的字；場次短名的字由程式依 data.json 補上 -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&amp;display=swap&amp;text=0123456789%E4%B8%80%E4%B8%8D%E4%B9%8B%E4%BA%8B%E4%BA%9E%E4%BB%80%E4%BB%96%E4%BB%A5%E4%BB%B6%E4%BD%86%E4%BD%A0%E4%BE%86%E5%85%88%E5%85%8D%E5%85%AC%E5%85%B6%E5%88%B0%E5%89%8D%E5%8F%AF%E5%91%8A%E5%93%AA%E5%95%8F%E5%96%AE%E5%9B%9B%E5%9C%8B%E5%A0%B4%E5%A4%96%E5%AE%9A%E5%AF%AB%E5%BD%B1%E6%80%8E%E6%8A%95%E6%94%B6%E6%96%87%E6%96%99%E6%96%B0%E6%98%8E%E6%99%82%E6%9B%B4%E6%9C%83%E6%9C%9F%E6%9F%A5%E6%AC%A1%E6%B2%92%E6%B4%B2%E6%B8%85%E7%9A%84%E7%9C%8B%E7%A0%94%E7%A8%8B%E7%A8%BF%E7%B3%BB%E7%B4%80%E8%81%B2%E8%97%8F%E8%A6%8F%E8%A8%8E%E8%AB%96%E8%B2%A1%E8%B2%AC%E8%B3%87%E8%BE%A6%E8%BF%91%E9%81%8E%E9%81%B8%E9%82%84%E9%87%91%E9%8C%84%E9%9F%BF%E9%BA%BC%EF%BC%8C%EF%BC%9F">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&amp;display=swap&amp;text=0123456789%E4%B8%80%E4%B8%8D%E4%B9%8B%E4%BA%8B%E4%BA%9E%E4%BB%80%E4%BB%96%E4%BB%A5%E4%BB%B6%E4%BD%86%E4%BD%A0%E4%BE%86%E5%85%88%E5%85%8D%E5%85%AC%E5%85%B6%E5%88%B0%E5%89%8D%E5%8F%AF%E5%91%8A%E5%93%AA%E5%95%8F%E5%96%AE%E5%9B%9B%E5%9C%8B%E5%A0%B4%E5%A4%96%E5%AE%9A%E5%AF%AB%E5%BD%B1%E6%80%8E%E6%8A%95%E6%94%B6%E6%96%87%E6%96%99%E6%98%8E%E6%99%82%E6%9C%83%E6%9C%9F%E6%9F%A5%E6%AC%A1%E6%B2%92%E6%B4%B2%E6%B8%85%E7%9A%84%E7%9C%8B%E7%A0%94%E7%A8%8B%E7%A8%BF%E7%B3%BB%E8%81%B2%E8%97%8F%E8%A6%8F%E8%A8%8E%E8%AB%96%E8%B2%A1%E8%B2%AC%E8%B3%87%E8%BE%A6%E8%BF%91%E9%81%8E%E9%81%B8%E9%82%84%E9%87%91%E9%9F%BF%E9%BA%BC%EF%BC%8C%EF%BC%9F">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--ground:#fde8e1;--card:#fff;--ink:#14152c;--ink2:#474964;--ink3:#666884;--line:#e3e4ef;--ctl:#8486a3;--blue:#2432cf;--bluet:#212fc2;--tint:#e9ebff;--stub:#ffcfc3;--stub2:#fff1ec;--tile:#fff1ec;--red:#d32817;--redt:#a81a0c;--hall:#2432cf;--hall2:#1b279f;--hall3:#3848e8;--slide:#fff;--disp:"Chiron GoRound TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--num:"Barlow Condensed","Arial Narrow","PingFang TC","Microsoft JhengHei",sans-serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif;--x0:#f1f2f8;--x1:#dfe2ff;--x2:#ffdcd2;--x3:#ffcfc3;--x4:#dcdfff}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10112a;--ground:#181a3a;--card:#22254e;--ink:#f2f2fa;--ink2:#c3c5dc;--ink3:#a3a6c6;--line:#383c6d;--ctl:#7b7fae;--blue:#4a5af5;--bluet:#b3bcff;--tint:#30356e;--stub:#5a2a38;--stub2:#3b2a45;--tile:#22254e;--red:#d53826;--redt:#ffab9e;--hall:#1a2190;--hall2:#10155f;--hall3:#2831ad;--slide:#e9ebfb;--x0:#2c3060;--x1:#3b4285;--x2:#30356e;--x3:#2b2f62;--x4:#3d4388}}
@@ -235,13 +235,9 @@ textarea{width:100%;min-height:160px;margin-top:8px;font:14px/1.6 var(--sans);co
 .fine .wrap{display:grid;gap:12px}
 .card{background:var(--card);border-radius:16px;padding:24px 18px}
 .card h2{font-size:clamp(23px,3vw,28px);margin-bottom:12px}
-.card h3{font-size:19px;line-height:1.4;margin:22px 0 4px}
 .card p{color:var(--ink2);margin-top:8px}
 .card .notes li{font-size:16px;color:var(--ink2)}
 .card .by{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-weight:600}
-#log li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
-#log li:first-child{border-top:0}
-#log b{font:700 19px/1.35 var(--num)}
 #l-skip li{padding:9px 0;border-bottom:1px solid var(--line)}
 #l-skip{columns:340px 2;column-gap:48px;margin-top:14px}#l-skip li{break-inside:avoid}
 footer{margin-top:64px;background:var(--hall);height:112px;position:relative;overflow:hidden}
@@ -449,8 +445,6 @@ footer:has(.hits:not([hidden])){height:auto;padding:34px 0 118px}
 <p>「可以投」和「國外」的日期、費用、資格，來自主辦單位的公告、附件或官網。「還沒公告」是上一屆的資料，新一屆的日期和費用都可能改變。</p>
 <p>領域照徵稿公告、附件和海報寫的主題標，沒寫到的就不標。公告只寫「財務金融」或「財務管理」的，另外列成「不分細項」。</p>
 <p>只在系上轉寄、沒有對外公告的場次可能會漏掉。要登入 Google 才能看的表單，內容沒有確認過。</p>
-<h3>更新紀錄</h3>
-<ul id="log"></ul>
 </div>
 </div></section>
 
@@ -932,7 +926,6 @@ $('tracker').append(...TRK.map(([n, c, d, e]) => el('li', '', el('b', '', md(d))
 $('lost').append(...D.lost.map(([n, t]) => el('li', '', el('span', '', n), el('small', '', t))));
 $('l-skip').append(...D.skip.map(([n, t, u]) => el('li', '', u ? a(u, n) : n, '：' + t)));
 $('rules').append(...D.rules.map(([k, h, t, l, u]) => el('li', '', icon(k), el('h3', '', h), el('p', '', t, u ? a(u, l) : ''))));
-$('log').append(...D.log.slice(0, 10).map(([d, id, t]) => el('li', '', el('b', '', md(d)), el('span', '', (byId[id] ? byId[id].s + '：' : '') + t))));
 
 /* 上次更新：太久沒更新要講出來 */
 const stale = TODAY - num(D.chk);
