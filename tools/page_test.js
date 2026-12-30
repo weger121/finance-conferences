@@ -11,6 +11,7 @@ const ok = (name, v, info) => { if (!v) { bad++; console.log('✗ ' + name, info
     for (const t of ['open', 'est', 'abroad']) {
       await p.click('#t-' + t); const want = D.recs.filter(r => r.t === t).map(r => r.id).sort(), got = await p.$$eval('.row', L => L.map(x => x.id.slice(2)).sort()); ok(t + ' 場次', want.join() === got.join(), got.length + '／' + want.length);
       for (const id of want) await p.$eval('#n-' + id, x => x.click()); // 每一場都打開看看
+      for (const r of D.recs.filter(r => r.t === t)) { const m = (r.dl || []).find(x => x[3]); if (!m?.[2] || m[2].startsWith('23:59')) continue; const x = await p.textContent('#r-' + r.id + ' .w'); ok(r.s + ' 的截稿時間有顯示', x.includes('點'), x); }
       const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); ok(t + ' 沒有超出螢幕', wide <= 0, wide);
       const odd = await p.$$eval('.row', L => L.filter(x => /undefined|NaN|null|\[object/.test(x.innerText)).map(x => x.id)); ok(t + ' 沒有怪字', !odd.length, odd);
     }

@@ -523,7 +523,12 @@ const mdw = s => md(s) + '（' + wd(s) + '）';
 const ymdw = s => P(s)[0] + '/' + mdw(s);
 const xun = s => { const [, m, d] = P(s); return m + ' 月' + (d <= 10 ? '上旬' : d <= 20 ? '中旬' : '下旬'); };
 const span = (x, y) => !y || y === x ? mdw(x) : P(x)[1] === P(y)[1] ? md(x) + '–' + P(y)[2] : md(x) + '–' + md(y);
-const clock = t => ({'08:00': '早上 8 點', '12:00': '中午 12 點', '17:00': '下午 5 點'})[t] || (/^\d/.test(t || '') ? '' : t || '');
+/* 截稿時間的說法。23:59 等於整天都能交，不用寫；其他時間一定要寫出來 */
+const clock = t => {
+  const m = /^(\d\d):(\d\d)(.*)/.exec(t || ''); if (!m) return t || '';
+  const h = +m[1], k = +m[2]; if (h === 23 && k === 59) return '';
+  return (h < 6 ? '凌晨' : h < 12 ? '早上' : h === 12 ? '中午' : h < 18 ? '下午' : '晚上') + ' ' + (h > 12 ? h - 12 : h) + ' 點' + (k ? ' ' + k + ' 分' : '') + m[3];
+};
 const ym = s => P(s)[0] * 12 + P(s)[1] - 1;
 const slash = s => s.replaceAll('-', '/');
 /* 當天官網連不上的場次，查核日停在上一次讀到的日期 */
@@ -536,6 +541,8 @@ for (const r of R) {
   // 還沒公告的：上一屆日期整組往後推幾年，推到會期還沒過
   r.k = 0; if (isEst(r)) do r.k++; while (num(addY(r.lev[1] || r.lev[0], r.k)) < TODAY);
   const L = (isEst(r) ? r.ldl : r.dl) || [];
+  // 「3/24 凌晨 0 點」其實是 3/23 要交：改成前一天晚上 12 點，日期、倒數和行事曆才不會多算一天
+  for (const x of L) if (x[2] === '00:00') { x[1] = iso(num(x[1]) - 1); x[2] = '24:00'; }
   r.main = L.find(x => x[3]) || L[0];
   r.d = r.main ? addY(r.main[1], r.k) : '';
   const e = (r.lev || r.ev).map(s => addY(s, r.k));
@@ -685,8 +692,9 @@ const flat = s => s.replaceAll('-', '');
 function gcal(title, d, time, r, d2) {
   let dates = flat(d) + '/' + flat(iso(num(d2 || d) + 1));
   if (/^\d\d:\d\d$/.test(time || '')) {
-    const [h, m] = time.split(':').map(Number), hm = v => String(v / 60 | 0).padStart(2, 0) + String(v % 60).padStart(2, 0) + '00';
-    dates = flat(d) + 'T' + hm(h * 60 + m - 30) + '/' + flat(d) + 'T' + hm(h * 60 + m);
+    // 截止前 30 分鐘到截止，跨過午夜時日期跟著換
+    const [h, m] = time.split(':').map(Number), at = v => new Date(num(d) * DAY + v * 6e4).toISOString().replace(/[-:]|\.\d+Z/g, '');
+    dates = at(h * 60 + m - 30) + '/' + at(h * 60 + m);
   }
   return 'https://calendar.google.com/calendar/render?' + new URLSearchParams({action: 'TEMPLATE', text: title, dates, ctz: 'Asia/Taipei', details: r.n + '\n' + src(r), location: d2 !== undefined ? [r.v, r.city].filter(Boolean).join('，') : ''});
 }
