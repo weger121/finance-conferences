@@ -209,7 +209,10 @@ print(f'\n【2】彙整頁和主辦單位首頁新出現的標題：{len(fresh)}
 for n, t, v in fresh[:80]: print(f'  [{n}] {t[:160]}  {v}')
 if len(fresh) > 80: print(f'  …另外 {len(fresh) - 80} 則')
 print(f'\n【3】參考網站的變動（只當線索，要回官網確認）：{len(refnew)} 筆')
+# 新增的排最前面，再來是還沒辦的，已經辦完的放最後，才不會被 30 筆的上限蓋掉
+refnew.sort(key=lambda r: (r[0] != '新增', str(r[2].get('event_end') or r[2].get('event_start') or '9') < str(TODAY)))
 for k, n, x in refnew[:30]: print(f'  {k} {n[:80]}  ' + json.dumps({a: b for a, b in x.items() if b and a not in ("name",)}, ensure_ascii=False)[:420])
+if len(refnew) > 30: print(f'  …另外 {len(refnew) - 30} 筆')
 print(f'\n【4】這次要上網搜尋新公告的場次（{len(search)} 場）')
 for s, dl, r in search: print(f"  {r['id']}｜{r['s']}｜{r['n']}｜主辦 {r['o']}｜上屆會期 {r['lev'][0]}｜推估 {dl} 天後截稿｜上次搜尋 {s or '沒有'}")
 print(f'\n【5】已經辦完，要改回「還沒公告」或移除：' + (head([r['id'] for r in ended]) or '沒有'))
